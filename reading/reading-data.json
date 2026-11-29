@@ -1914,14 +1914,6 @@
       "added": "2026-11-27"
     },
     {
-      "slug": "how-i-learned-to-stop-worrying-and-love-ai-writing",
-      "title": "how i learned to stop worrying and love AI writing",
-      "url": "https://sunilpai.dev/posts/how-i-learned-to-stop-worrying-and-love-ai-writing/",
-      "category": "ai",
-      "summary": "Sunil Pai argues that the growing annoyance with AI-generated writing comes from readers hearing the same two or three model voices everywhere, and that what they actually read for is articulation: the phrasing, tone and tics that carry who the writer is. He compares it to musical articulation, where two guitarists play the same notes as recognisably different music, and to quantizing a performance in a DAW, which strips the timing that made it sound human. Polishing text into a professional voice throws away information: his most popular post, the senior engineer death spiral, was a raw voice dump, and readers said it felt like he was sitting next to them.\n\nHis own practice is to talk out a topic at length and then work with an LLM on the transcript. Two things come out of that. The first is that articulating reveals thought he did not know he had: one idea turns out to be six, some contradict each other, and one is better than the original. Handing the model a couple of sentences would have returned one well-phrased thought and lost the other five. The second is that asking the model to keep his phrasing, grammar and tics teaches him what his voice is, which he had never consciously noticed.\n\nHe also describes the opposite direction as a form of articulation: letting the model generate broad material and whittling it down until he finds what he cares about. Being bothered by small details of reasonable output makes him discover opinions he could not have stated up front. He sees the same thing in good AI art and in synthesizer music, where nobody asks what percentage of a Brian Eno track was made by the person. His closing point is that \"was this made by AI\" will become the least interesting question about most work, and that it would be a loss if the most expressive instrument yet invented left everyone sounding like the same three people.",
-      "added": "2026-11-28"
-    },
-    {
       "slug": "how-to-add-agentic-webmcp-search-to-a-static-site-like-an-11ty-blog",
       "title": "How to add agentic WebMCP search to a static site (like an 11ty blog)",
       "url": "https://evanxmerz.com/post/how-to-add-webmcp-search-to-a-static-website/",
@@ -3883,6 +3875,16 @@
       "summary": "The article argues that when working in an unclear situation — no clear guidance, no idea what will help — the best course of action is usually to \"flail about\": try many things quickly rather than waiting cautiously for better understanding. Flailing well rests on three principles: try lots of different things, pay close attention to feedback, and ruthlessly drop anything that isn't getting positive results. The author identifies three kinds: product flailing (try features until one gets traction), engineering flailing (make speculative changes rather than fully understanding the system first), and organizational flailing (automate, volunteer, propose; feedback sensitivity is critical). Flailing feels like failing from the inside — treat that feeling as a signal you're exploring correctly, not evidence of trouble.",
       "added": "2026-11-23",
       "read": "2026-11-23",
+      "has_notes": true
+    },
+    {
+      "slug": "how-i-learned-to-stop-worrying-and-love-ai-writing",
+      "title": "how i learned to stop worrying and love AI writing",
+      "url": "https://sunilpai.dev/posts/how-i-learned-to-stop-worrying-and-love-ai-writing/",
+      "category": "ai",
+      "summary": "Sunil Pai argues that the growing annoyance with AI-generated writing comes from readers hearing the same two or three model voices everywhere, and that what they actually read for is articulation: the phrasing, tone and tics that carry who the writer is. He compares it to musical articulation, where two guitarists play the same notes as recognisably different music, and to quantizing a performance in a DAW, which strips the timing that made it sound human. Polishing text into a professional voice throws away information: his most popular post, the senior engineer death spiral, was a raw voice dump, and readers said it felt like he was sitting next to them.\n\nHis own practice is to talk out a topic at length and then work with an LLM on the transcript. Two things come out of that. The first is that articulating reveals thought he did not know he had: one idea turns out to be six, some contradict each other, and one is better than the original. Handing the model a couple of sentences would have returned one well-phrased thought and lost the other five. The second is that asking the model to keep his phrasing, grammar and tics teaches him what his voice is, which he had never consciously noticed.\n\nHe also describes the opposite direction as a form of articulation: letting the model generate broad material and whittling it down until he finds what he cares about. Being bothered by small details of reasonable output makes him discover opinions he could not have stated up front. He sees the same thing in good AI art and in synthesizer music, where nobody asks what percentage of a Brian Eno track was made by the person. His closing point is that \"was this made by AI\" will become the least interesting question about most work, and that it would be a loss if the most expressive instrument yet invented left everyone sounding like the same three people.",
+      "added": "2026-11-28",
+      "read": "2026-11-29",
       "has_notes": true
     },
     {
