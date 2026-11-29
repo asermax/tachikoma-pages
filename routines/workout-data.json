@@ -78,7 +78,7 @@
       "location": "Climbing Gym - Bar + TRX/Bands",
       "exercises": [
         {
-          "name": "Chin-ups",
+          "name": "Pull-ups",
           "detail": null,
           "sets": 3,
           "type": "reps",
@@ -88,17 +88,7 @@
           "rir": 2
         },
         {
-          "name": "TRX Rows",
-          "detail": null,
-          "sets": 3,
-          "type": "reps",
-          "target": "12",
-          "unit": "",
-          "weight": null,
-          "rir": 2
-        },
-        {
-          "name": "Full Push-ups",
+          "name": "TRX Wide Rows",
           "detail": null,
           "sets": 3,
           "type": "reps",
@@ -108,17 +98,27 @@
           "rir": 2
         },
         {
-          "name": "TRX Pistol Squats",
-          "detail": "assisted",
+          "name": "Hollow Body Hold",
+          "detail": null,
+          "sets": 3,
+          "type": "time",
+          "target": "30",
+          "unit": "s",
+          "weight": null,
+          "rir": 2
+        },
+        {
+          "name": "Single-Leg RDL",
+          "detail": "DB opposite hand",
           "sets": 3,
           "type": "reps",
-          "target": "6",
+          "target": "8",
           "unit": "",
           "weight": null,
           "rir": 2
         },
         {
-          "name": "Hanging Knee Raises",
+          "name": "Band Pallof Press",
           "detail": null,
           "sets": 3,
           "type": "reps",
