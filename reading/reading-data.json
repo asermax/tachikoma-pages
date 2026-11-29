@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "queue": [
     {
       "slug": "conductors-to-orchestrators",
@@ -1944,6 +1944,14 @@
       "category": "ai",
       "summary": "A talk by Michael Nielsen (Astera Institute, Jan 28, 2026) on navigating risk from transformative technology, especially ASI. It opens with the 1954 Castle Bravo test: designers expected 6 megatons, got 15, because lithium-7 they assumed inert converted to tritium far faster than predicted. For Nielsen that is the pattern behind asbestos, DDT, leaded gasoline and CFCs: capable scientists, good intentions, and a latent capability nobody anticipated. Against Astera's motto 'The future, faster', the real question is which future.\n\nHe argues 'balancing risks and opportunities' is a platitude without better models of risk and of the institutions that shape science. A long section applies this to AI for virus design: individually moderate discoveries combine into something far worse (a 'scientific dysergy'), while the same tools enable gene therapies, phage therapy and biological foundation models, with protein design the most advanced case. Expert opinion splits between skeptics and believers in the artificial-cell vision; Nielsen finds the scientific interest too great to stop.\n\nThe summary covers roughly the first sixth of the essay; the later sections on ASI risk proper were not read. Thesis so far: good intentions don't ensure good outcomes with powerful technology, and society needs better conceptual models, not platitudes.",
       "added": "2026-11-28"
+    },
+    {
+      "slug": "just-pick-the-smarter-model",
+      "title": "Just pick the smarter model",
+      "url": "https://www.seangoedecke.com/just-pick-the-smarter-model/",
+      "category": "ai",
+      "summary": "Sean Goedecke argues against the common advice of choosing the smallest AI model that can handle a task. He contends that in almost all cases, you should simply pick the smartest model you can afford, dismissing the notion that \"existing models are already smart enough\" as nonsense.\n\nHis first argument is economic: you pay per-token, not per-solution. A model that costs five times more per token but solves the problem in a tenth of the tokens is twice as cost-efficient, so smarter models are often cheaper in practice. Second, real-world problems conceal a mountain of hidden sub-problems (under-provisioned databases, accidentally-working code, silently dropped requests), and a model that is only just smart enough to fix the surface issue is far less valuable than one that can tackle the stack underneath.\n\nHe further argues that almost all problems become soluble with sufficient intelligence — identifying the real problems, prioritizing root causes, and solving trivial issues at a glance all become easy. Drawing an analogy to hiring, he frames intelligence as a difference in quality, not quantity: small teams of excellent engineers outperform large groups of merely adequate ones because they find solutions others would never see regardless of time spent.\n\nHis conclusion: aim as much intelligence at every problem as possible — your own, that of the most capable people you know, and that of the best available LLMs. Tech leaders should hire the smartest humans and rent the smartest models they can afford.",
+      "added": "2026-11-29"
     }
   ],
   "archive": [
