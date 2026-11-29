@@ -1938,14 +1938,6 @@
       "added": "2026-11-28"
     },
     {
-      "slug": "bobs-company",
-      "title": "Bob's Company",
-      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-      "category": "ai",
-      "summary": "Armin Ronacher tells the story of \"Bob,\" a car enthusiast and former software engineer who founded a niche software company in 1999 selling tools to car enthusiasts and mechanics. Over 27 years it grew to 16 engineers, making Bob a modest millionaire, though he hasn't coded in two decades. He now faces a divorce and a slowly failing business.\n\nOver the last nine months Bob became obsessed with Claude and Codex, vibe-coding projects on the side. After reviewing his books and seeing weak revenue per employee, he fired all but three of his best engineers. The remaining skeleton crew now spends their days \"reviewing\" PRs submitted by Bob and his AI agent: Bob dictates requests into the agent on weekends, and engineers arrive Monday to an avalanche of low-quality \"slop.\" Bob feels like he's building again for the first time since the mid-2000s and believes the decision makes sense.\n\nThe core irony: Bob's niche was protected only by its small size and the specialized knowledge, reverse-engineering effort, and car access needed to enter it. Today's AI models already know most of what took years to figure out, so the same tools Bob expects to replace his engineers also lower the barriers for others to replace his business entirely. The three remaining engineers are aware of this, morale is low, and they may leave.\n\nRonacher concludes that Bob might end up with a leaner, better company — or alone, with fewer customers and no business at all. He closes by suggesting that \"Bob\" is likely not a unique case: many such owners probably exist. (The article is tagged ai, business, and thoughts.)",
-      "added": "2026-11-29"
-    },
-    {
       "slug": "just-pick-the-smarter-model",
       "title": "Just pick the smarter model",
       "url": "https://www.seangoedecke.com/just-pick-the-smarter-model/",
@@ -3903,6 +3895,16 @@
       "summary": "Michael Nielsen's free online book (2015, last updated December 2019). It teaches the core concepts behind neural nets and deep learning in a hands-on, intuition-first way, building from first principles with working code. Six chapters: (1) recognizing handwritten digits, covering perceptrons, sigmoid neurons and gradient descent; (2) how backpropagation works, with its four fundamental equations; (3) improving how networks learn, covering cross-entropy, regularization, weight initialization and hyper-parameters; (4) a visual proof that neural nets can compute any function; (5) why deep networks are hard to train, covering the vanishing gradient problem; (6) deep learning, covering convolutional networks and the state of image recognition. The page also has an appendix on whether there is a simple algorithm for intelligence, an FAQ and a code repository.",
       "added": "2026-11-28",
       "read": "2026-11-28",
+      "has_notes": true
+    },
+    {
+      "slug": "bobs-company",
+      "title": "Bob's Company",
+      "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
+      "category": "ai",
+      "summary": "Armin Ronacher tells the story of \"Bob,\" a car enthusiast and former software engineer who founded a niche software company in 1999 selling tools to car enthusiasts and mechanics. Over 27 years it grew to 16 engineers, making Bob a modest millionaire, though he hasn't coded in two decades. He now faces a divorce and a slowly failing business.\n\nOver the last nine months Bob became obsessed with Claude and Codex, vibe-coding projects on the side. After reviewing his books and seeing weak revenue per employee, he fired all but three of his best engineers. The remaining skeleton crew now spends their days \"reviewing\" PRs submitted by Bob and his AI agent: Bob dictates requests into the agent on weekends, and engineers arrive Monday to an avalanche of low-quality \"slop.\" Bob feels like he's building again for the first time since the mid-2000s and believes the decision makes sense.\n\nThe core irony: Bob's niche was protected only by its small size and the specialized knowledge, reverse-engineering effort, and car access needed to enter it. Today's AI models already know most of what took years to figure out, so the same tools Bob expects to replace his engineers also lower the barriers for others to replace his business entirely. The three remaining engineers are aware of this, morale is low, and they may leave.\n\nRonacher concludes that Bob might end up with a leaner, better company — or alone, with fewer customers and no business at all. He closes by suggesting that \"Bob\" is likely not a unique case: many such owners probably exist. (The article is tagged ai, business, and thoughts.)",
+      "added": "2026-11-29",
+      "read": "2026-11-29",
       "has_notes": true
     }
   ]
