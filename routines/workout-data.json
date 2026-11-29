@@ -1,5 +1,5 @@
 {
-  "week": "2026-W47",
+  "week": "2026-W48",
   "days": {
     "Monday": {
       "location": "Home - Dumbbells",
@@ -76,7 +76,68 @@
     },
     "Thursday": {
       "location": "Climbing Gym - Bar + TRX/Bands",
-      "exercises": []
+      "exercises": [
+        {
+          "name": "Chin-ups",
+          "detail": null,
+          "sets": 3,
+          "type": "reps",
+          "target": "5",
+          "unit": "",
+          "weight": null,
+          "rir": 2
+        },
+        {
+          "name": "TRX Rows",
+          "detail": null,
+          "sets": 3,
+          "type": "reps",
+          "target": "12",
+          "unit": "",
+          "weight": null,
+          "rir": 2
+        },
+        {
+          "name": "Full Push-ups",
+          "detail": null,
+          "sets": 3,
+          "type": "reps",
+          "target": "10",
+          "unit": "",
+          "weight": null,
+          "rir": 2
+        },
+        {
+          "name": "TRX Pistol Squats",
+          "detail": "assisted",
+          "sets": 3,
+          "type": "reps",
+          "target": "6",
+          "unit": "",
+          "weight": null,
+          "rir": 2
+        },
+        {
+          "name": "Hanging Knee Raises",
+          "detail": null,
+          "sets": 3,
+          "type": "reps",
+          "target": "10",
+          "unit": "",
+          "weight": null,
+          "rir": 2
+        },
+        {
+          "name": "Wrist Extensions",
+          "detail": "light DB",
+          "sets": 2,
+          "type": "reps",
+          "target": "20",
+          "unit": "",
+          "weight": null,
+          "rir": 2
+        }
+      ]
     },
     "Friday": {
       "location": "Rest",
