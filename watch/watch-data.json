@@ -210,6 +210,16 @@
       "summary": "In this presentation, mathematician Terence Tao discusses \"Math 2.0,\" examining how artificial intelligence is transforming pure mathematics by shifting research from an era of proof scarcity to proof abundance. He explains that pure math is uniquely suited for machine learning due to its objective verifiability and digitizability, though AI performance remains \"jagged\" and prone to reporting bias. Tao argues that the future of mathematics requires expanding research frontiers and decentering traditional problem-solving in favor of imaginative human-AI collaboration. This talk is ideal for mathematicians, AI researchers, and technologists seeking to understand the evolving role of AI in scientific discovery.",
       "added": "2026-11-05",
       "times_shown": 0
+    },
+    {
+      "slug": "agentic-insanity-armin-ronacher-devfest-vienna-2026-opening-keynote",
+      "title": "Agentic Insanity | Armin Ronacher | DevFest Vienna 2026 Opening Keynote",
+      "url": "https://www.youtube.com/watch?v=J8wVZKt3Mho",
+      "video_id": "J8wVZKt3Mho",
+      "channel": "GDG Vienna",
+      "summary": "Armin Ronacher's DevFest Vienna 2026 keynote walks through his own arc with AI coding agents, from treating the model as an intern to running autonomous loops that built a JS interpreter and games in days. He argues the bottleneck is moving from writing and reviewing code to communication, project management, and writing good test specs, and that development is shifting toward multi-agent collaboration where living documentation is what keeps humans in control. He also covers the downsides: lower friction means automated vulnerability exploitation, plus heavy data center demand. Useful for engineers and tech leads thinking about how their role changes with agents.",
+      "added": "2026-11-29",
+      "times_shown": 0
     }
   ],
   "archive": [
