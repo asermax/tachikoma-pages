@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-01T02:00:34.292689-03:00",
+  "generated_at": "2026-12-02T02:00:53.380937-03:00",
   "week_start": "2026-11-29",
   "week_label": "November 29 - December 05, 2026",
-  "last_updated": "Tuesday, December 01, 2026 at 02:00",
+  "last_updated": "Wednesday, December 02, 2026 at 02:00",
   "stats": {
-    "completed": 3.0,
-    "planned": 3,
-    "display": "3 / 3"
+    "completed": 2.0357142857142856,
+    "planned": 5,
+    "display": "2.0 / 5"
   },
   "daily": {
     "Sunday": {
@@ -20,9 +20,9 @@
       "total": 1
     },
     "Tuesday": {
-      "status": "empty",
+      "status": "missed",
       "completed": 0,
-      "total": 0
+      "total": 2
     },
     "Wednesday": {
       "status": "empty",
@@ -142,10 +142,10 @@
     }
   ],
   "spirit": {
-    "state": "thriving",
+    "state": "tired",
     "emoji": "\ud83d\udc2c",
     "title": "\ud83d\udc2c Spring Dolphin",
-    "image": "assets/thriving.webp",
-    "description": "Your spring dolphin leaps clean out of the bay in blazing sun \u2014 water spraying, flowers on the shore, full energy."
+    "image": "assets/tired.webp",
+    "description": "Your spring dolphin floats belly-up in the grey drizzle \u2014 one fin up, fog over the hills, running on fumes."
   }
 }
