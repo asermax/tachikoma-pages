@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T02:00:53.380937-03:00",
+  "generated_at": "2026-12-03T02:00:28.083893-03:00",
   "week_start": "2026-11-29",
   "week_label": "November 29 - December 05, 2026",
-  "last_updated": "Wednesday, December 02, 2026 at 02:00",
+  "last_updated": "Thursday, December 03, 2026 at 02:00",
   "stats": {
-    "completed": 2.0357142857142856,
-    "planned": 5,
-    "display": "2.0 / 5"
+    "completed": 3.357142857142857,
+    "planned": 7,
+    "display": "3.4 / 7"
   },
   "daily": {
     "Sunday": {
@@ -25,9 +25,9 @@
       "total": 2
     },
     "Wednesday": {
-      "status": "empty",
-      "completed": 0,
-      "total": 0
+      "status": "partial",
+      "completed": 1,
+      "total": 2
     },
     "Thursday": {
       "status": "empty",
@@ -50,17 +50,17 @@
       "name": "Claude Architect Study",
       "emoji": "\ud83c\udf93",
       "status": "pending",
-      "accumulated": "75min",
+      "accumulated": "145min",
       "target": "420min",
-      "progress_pct": 17
+      "progress_pct": 34
     },
     {
       "name": "Wind-Down Routine",
       "emoji": "\ud83c\udf19",
       "status": "pending",
-      "accumulated": "1 nights",
+      "accumulated": "2 nights",
       "target": "6 nights",
-      "progress_pct": 16
+      "progress_pct": 33
     }
   ],
   "routines": [
@@ -71,7 +71,7 @@
       "sessions": [
         {
           "day": "Tue",
-          "status": "pending"
+          "status": "skipped"
         },
         {
           "day": "Thu",
@@ -90,12 +90,12 @@
       "sessions": [
         {
           "day": "Wed",
-          "status": "pending"
+          "status": "done"
         }
       ],
-      "metrics_total": "",
+      "metrics_total": "0.8h",
       "comparison": "",
-      "done": 0,
+      "done": 1,
       "total": 1
     },
     {
@@ -105,7 +105,7 @@
       "sessions": [
         {
           "day": "Tue",
-          "status": "pending"
+          "status": "skipped"
         },
         {
           "day": "Thu",
