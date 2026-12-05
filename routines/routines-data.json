@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T02:00:41.086939-03:00",
+  "generated_at": "2026-12-05T02:01:11.828625-03:00",
   "week_start": "2026-11-29",
   "week_label": "November 29 - December 05, 2026",
-  "last_updated": "Friday, December 04, 2026 at 02:00",
+  "last_updated": "Saturday, December 05, 2026 at 02:01",
   "stats": {
-    "completed": 4.110714285714286,
+    "completed": 3.9314285714285715,
     "planned": 9,
-    "display": "4.1 / 9"
+    "display": "3.9 / 9"
   },
   "daily": {
     "Sunday": {
@@ -50,9 +50,9 @@
       "name": "Claude Architect Study",
       "emoji": "\ud83c\udf93",
       "status": "pending",
-      "accumulated": "171min",
+      "accumulated": "186min",
       "target": "420min",
-      "progress_pct": 40
+      "progress_pct": 44
     },
     {
       "name": "Wind-Down Routine",
