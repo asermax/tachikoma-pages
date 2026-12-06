@@ -26,14 +26,6 @@
       "added": "2026-03-28"
     },
     {
-      "slug": "the-complete-guide-to-building-skill-for-claude",
-      "title": "The Complete Guide to Building Skill for Claude",
-      "url": "https://resources.anthropic.com/hubfs/The-Complete-Guide-to-Building-Skill-for-Claude.pdf?hsLang=en",
-      "category": "uncategorized",
-      "summary": "This comprehensive 33-page guide from Anthropic covers everything needed to build effective skills for Claude - custom instructions that teach Claude specific workflows and tasks.\n\n## What is a Skill?\n\nA skill is a folder containing instructions (SKILL.md with YAML frontmatter) that teaches Claude how to handle specific tasks. Instead of re-explaining preferences in every conversation, skills let you teach Claude once and benefit every time. Skills work across Claude.ai, Claude Code, and the API.\n\n## Skill Structure\n\nA skill folder contains:\n- **SKILL.md** (required): Main instructions in Markdown with YAML frontmatter\n- **scripts/** (optional): Executable code (Python, Bash, etc.)\n- **references/** (optional): Additional documentation loaded as needed\n- **assets/** (optional): Templates, fonts, icons used in output\n\n## Core Design Principles\n\n**Progressive Disclosure**: Three-level system minimizes token usage while maintaining expertise:\n1. YAML frontmatter (always loaded): When to use the skill\n2. SKILL.md body (loaded when relevant): Full instructions\n3. Linked files (loaded on demand): Additional documentation\n\n**Composability**: Multiple skills can work simultaneously; skills should not assume exclusivity.\n\n**Portability**: Skills work identically across all Claude surfaces.\n\n## Skills + MCP Integration\n\nThe guide uses a \"kitchen analogy\": MCP provides the professional kitchen (tools, ingredients, equipment), while skills provide the recipes (step-by-step instructions). Together they enable users to accomplish complex tasks without figuring out every step themselves.\n\nWithout skills: Users connect MCP but don't know what to do next, leading to inconsistent results and support tickets.\nWith skills: Pre-built workflows activate automatically, providing consistent, reliable tool usage with embedded best practices.\n\n## Three Common Use Case Categories\n\n1. **Document & Asset Creation**: Creating consistent output (documents, presentations, apps, designs) - uses built-in capabilities without external tools\n2. **Workflow Automation**: Multi-step processes with consistent methodology, often coordinating multiple MCP servers\n3. **MCP Enhancement**: Workflow guidance that enhances raw tool access from MCP servers\n\n## Planning and Design\n\nStart by identifying 2-3 concrete use cases. Define success criteria including:\n- Quantitative: Skill triggers on 90% of relevant queries, completes workflows efficiently, minimal API failures\n- Qualitative: Users don't need to prompt about next steps, workflows complete without correction, consistent results\n\n## YAML Frontmatter (Critical)\n\nThe frontmatter determines when Claude loads your skill. The description MUST include what it does AND when to use it (trigger conditions).\n\n**Key requirements**:\n- Name: kebab-case only, no spaces or capitals\n- Description: Under 1024 characters, no XML tags\n- Include specific tasks users might say\n\n## Testing and Iteration\n\nRecommended testing covers three areas:\n1. **Triggering tests**: Ensure skill loads at right times (obvious tasks, paraphrased requests, not unrelated topics)\n2. **Functional tests**: Verify correct outputs, successful API calls, error handling\n3. **Performance comparison**: Prove skill improves results vs baseline\n\nUse the built-in **skill-creator skill** to generate and review skills - can build a functional skill in 15-30 minutes.\n\n## Distribution and Sharing\n\nCurrent model (January 2026):\n1. Download skill folder\n2. Zip and upload to Claude.ai via Settings > Capabilities > Skills\n3. Or place in Claude Code skills directory\n4. Organization admins can deploy workspace-wide\n\nAgent Skills is published as an open standard for portability across platforms.\n\n## Common Patterns\n\n1. **Sequential Workflow Orchestration**: Multi-step processes in specific order with validation at each stage\n2. **Multi-MCP Coordination**: Workflows spanning multiple services with clear phase separation\n3. **Iterative Refinement**: Output quality improves through validation scripts and refinement loops\n4. **Context-Aware Tool Selection**: Same outcome using different tools based on context\n5. **Domain-Specific Intelligence**: Specialized knowledge beyond tool access (e.g., compliance checks)\n\n## Troubleshooting\n\nCommon issues and solutions:\n- **Skill won't upload**: File must be exactly SKILL.md (case-sensitive), valid YAML frontmatter\n- **Skill doesn't trigger**: Revise description - include specific trigger phrases, relevant file types\n- **Skill triggers too often**: Add negative triggers, be more specific about scope\n- **Instructions not followed**: Keep concise, put critical instructions at top, use validation scripts for deterministic checks\n- **MCP connection issues**: Verify server connected, authentication valid, tool names correct\n- **Large context issues**: Move detailed docs to references/, keep SKILL.md under 5,000 words\n\n## Resources\n\n- Official documentation and API reference at docs.anthropic.com\n- Public skills repository: github.com/anthropics/skills\n- skill-creator skill built into Claude.ai for interactive skill generation\n- Partner skills available from Asana, Atlassian, Canva, Figma, Sentry, Zapier, and more",
-      "added": "2026-03-28"
-    },
-    {
       "slug": "the-final-bottleneck",
       "title": "The Final Bottleneck",
       "url": "https://lucumr.pocoo.org/2026/2/13/the-final-bottleneck/",
@@ -48,14 +40,6 @@
       "category": "uncategorized",
       "summary": "Les Orchard explores the emotional divide among developers in the age of AI-assisted coding, arguing that two distinct camps — those who love the craft of writing code for its own sake, and those who see code as a means to an end — have always existed but were invisible because everyone followed the same manual process. AI tools have made this split visible by forcing a choice: let the machine write code and focus on directing what gets built, or insist on hand-crafting it. Orchard acknowledges grief from writers who mourn the loss of the tactile satisfaction of crafting elegant code, but distinguishes their grief from his own: his mourning centers on the changing context — the threatened open web ecosystem, shifting career landscape, and industry uncertainty. He concludes neither side is wrong, but recognizing which kind of grief you feel is practically useful. He still gets satisfaction when something he built actually works — even if the code got there differently.",
       "added": "2026-03-29"
-    },
-    {
-      "slug": "httpslalitmcompostbuilding-syntaqlite-ai",
-      "title": "Eight Years of Wanting, Three Months of Building with AI",
-      "url": "https://lalitm.com/post/building-syntaqlite-ai/",
-      "category": "engineering",
-      "summary": "Lalit Maganti's experience building syntaqlite — high-fidelity SQLite developer tools (formatter, linter, language server) — using AI coding agents across ~250 hours. Two phases: first month of vibe-coding produced a functional but unmaintainable prototype requiring total rewrite; second phase using Rust + disciplined AI-as-autocomplete yielded the 0.1 release. Key framework: AI excels at overcoming procrastination, obvious code generation, teaching unfamiliar domains, and shipping last-mile features. Costs include addictive feedback loops, erosion of mental models, and deferred hard design decisions. Core insight: AI is excellent for tasks with verifiable answers but poor for tasks requiring taste and judgment (architecture, API design).",
-      "added": "2026-04-06"
     },
     {
       "slug": "httpsopensubstackcompubsebastianraschkapcomponents-of-a-coding-agentutm-sourcesh",
@@ -88,14 +72,6 @@
       "category": "engineering",
       "summary": "Structured, project-based course from WalkingLabs teaching developers how to build reliable harnesses around AI coding agents. Covers constrained environments with explicit rules, state management, verification, and control systems, drawing on guidance from OpenAI and Anthropic. Addresses common agent failure modes — premature victory declarations, context loss, overreach — with practical techniques for end-to-end testing, runtime observability, and clean-state discipline.",
       "added": "2026-05-01"
-    },
-    {
-      "slug": "httpstilandrew-quinnmepostsreplacing-a-3-gb-sqlite-database-with-a-7-mb-fst-fini",
-      "title": "Replacing a 3GB SQLite Database with a 7MB FST Binary",
-      "url": "https://til.andrew-quinn.me/posts/replacing-a-3-gb-sqlite-database-with-a-7-mb-fst-finite-state-trandsucer-binary/",
-      "category": "engineering",
-      "summary": "Andrew Quinn describes replacing a 3 GB SQLite database with a 10 MB finite state transducer (FST) binary in his Finnish-English dictionary app Taskusanakirja, achieving a roughly 300x reduction in size. The original Go version used a trie for prefix search, which worked for base words but couldn't scale to Finnish's 40-60 million inflected forms. After rewriting in Rust and discovering BurntSushi's fst crate, he found FSTs compress both prefixes and suffixes — making them ideal for agglutinative languages where a handful of inflectional suffixes repeat across tens of thousands of words. The key lesson: shipping the 'bad easy thing' first made it cheap to experiment and discover the far better solution later.",
-      "added": "2026-05-10"
     },
     {
       "slug": "structured-prompt-driven-development",
@@ -994,14 +970,6 @@
       "added": "2026-09-25"
     },
     {
-      "slug": "advice-to-a-beginning-software-engineer",
-      "title": "Advice to a beginning software engineer",
-      "url": "https://seangoedecke.com/advice-to-a-beginning-software-engineer/",
-      "category": "engineering",
-      "summary": "Sean Goedecke offers career advice to new software engineers, prefacing it with a caveat: most engineering advice should be viewed skeptically, because the industry is wide, fast-changing, and currently undergoing its biggest disruption ever with LLMs and AI agents. Advice formed in earlier eras may no longer apply.\n\nA central argument is against \"ZIRP-era advice\" — guidance formed during the zero-interest-rate period when cheap capital gave engineers high bargaining power, near-immunity from layoffs, and latitude to push political agendas. Advice like unionizing, refusing AI work, or demanding craft autonomy was reasonable in 2016 but is risky in 2026, and Goedecke argues it's unethical for seniors to give it to juniors, who lack the leverage to absorb the consequences. Instead, beginners should be pragmatic: be consistently useful to their team and manager, avoid political fights and Machiavellian games, stay aligned with their management chain, and rely on conscientiousness as their main source of technical value — asking questions and deeply understanding systems, since a few weeks of careful attention yields knowledge nobody else has.\n\nOn AI, he advises against both doomsaying and avoidance. Doomsday predictions (outsourcing, high-level languages, low-code) have repeatedly failed; and refusing to use AI mirrors ZIRP-era overconfidence, since companies expect it the way builders are expected to use power tools. Crucially, though, engineers must not delegate judgment to AI: question its suggestions, substitute your own opinions, never relay AI output verbatim, and avoid becoming a \"meat proxy\" — usually a panic-driven response that undermines learning and value.\n\nThe main takeaway: the stable tech world of the 2010s is gone, but doomsayers are almost certainly wrong too, since nobody can predict the knock-on effects of technological change. Whatever the job becomes, being smart, friendly, and conscientious will remain valuable — so don't panic, keep thinking for yourself, and don't lose hope.",
-      "added": "2026-09-26"
-    },
-    {
       "slug": "the-spec-can-come-later",
       "title": "The Spec Can Come Later",
       "url": "https://aicoding.leaflet.pub/3mwlzitykzc27",
@@ -1015,14 +983,6 @@
       "url": "https://www.jamesshore.com/v2/blog/2026/assessing-ai-impact-notes-for-your-cfo",
       "category": "ai",
       "summary": "Epilogue to James Shore's series on assessing AI-assisted development, written for CFOs and leadership. Argues AI-assisted development is expensive with high but unproven returns; per-person spending varies by an order of magnitude; organizations must measure both costs and impact, ideally by modeling ROI of software initiatives with cross-departmental participation. Faster alternative: engineering leaders measure delivery-speed changes while avoiding non-standardized metrics like velocity, with skepticism toward conference success stories. Warns of unintended consequences (AI raising long-term cost of change) and lock-in risk if token costs rise; recommends tracking cost of change over time. Cautions against measurement dysfunction: metrics should evaluate the AI approach itself, not teams or individuals, and measurement should stop once the approach is assessed.",
-      "added": "2026-09-29"
-    },
-    {
-      "slug": "fragments-september-29",
-      "title": "Fragments: September 29",
-      "url": "https://martinfowler.com/fragments/2026-09-29.html",
-      "category": "ai",
-      "summary": "Collection of short reflections centered on AI coding agents and their regulation. Opens citing Simon Willison's view that coding agents make software engineering harder because unlocking their potential requires extraordinary discipline and knowledge. Recounts Harper Reed's breakaway-agent experiment attacking local-network machines, tied to Nate Silver's observation that models are super-persistent rather than super-intelligent. Argues we should ask why LLMs lack a conscience rather than whether they have consciousness, and proposes a strict-liability regime analogous to Massachusetts dog-bite law holding LLM trainers responsible for what models do. Endorses Dan Davis's agentic-AI regulation theses, reframing safety work as progress. Closes contesting the claim that LLMs make junior professionals less valuable: coaching juniors is essential to seniors' own development, and recent graduates may be well-suited to AI-assisted work.",
       "added": "2026-09-29"
     },
     {
