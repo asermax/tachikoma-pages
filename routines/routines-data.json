@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T02:00:38.084147-03:00",
-  "week_start": "2026-11-29",
-  "week_label": "November 29 - December 05, 2026",
-  "last_updated": "Sunday, December 06, 2026 at 02:00",
+  "generated_at": "2026-12-06T10:58:11.865569-03:00",
+  "week_start": "2026-12-06",
+  "week_label": "December 06 - December 12, 2026",
+  "last_updated": "Sunday, December 06, 2026 at 10:58",
   "stats": {
-    "completed": 4.776190476190476,
-    "planned": 10,
-    "display": "4.8 / 10"
+    "completed": 0,
+    "planned": 0,
+    "display": "0 / 0"
   },
   "daily": {
     "Sunday": {
@@ -15,24 +15,24 @@
       "total": 0
     },
     "Monday": {
-      "status": "done",
-      "completed": 1,
-      "total": 1
+      "status": "empty",
+      "completed": 0,
+      "total": 0
     },
     "Tuesday": {
-      "status": "missed",
+      "status": "empty",
       "completed": 0,
-      "total": 2
+      "total": 0
     },
     "Wednesday": {
-      "status": "partial",
-      "completed": 1,
-      "total": 2
+      "status": "empty",
+      "completed": 0,
+      "total": 0
     },
     "Thursday": {
-      "status": "partial",
-      "completed": 1,
-      "total": 2
+      "status": "empty",
+      "completed": 0,
+      "total": 0
     },
     "Friday": {
       "status": "empty",
@@ -40,9 +40,9 @@
       "total": 0
     },
     "Saturday": {
-      "status": "done",
-      "completed": 1,
-      "total": 1
+      "status": "empty",
+      "completed": 0,
+      "total": 0
     }
   },
   "goals": [
@@ -50,17 +50,17 @@
       "name": "Claude Architect Study",
       "emoji": "\ud83c\udf93",
       "status": "pending",
-      "accumulated": "186min",
+      "accumulated": "0min",
       "target": "420min",
-      "progress_pct": 44
+      "progress_pct": 0
     },
     {
       "name": "Wind-Down Routine",
       "emoji": "\ud83c\udf19",
       "status": "pending",
-      "accumulated": "2 nights",
+      "accumulated": "0 nights",
       "target": "6 nights",
-      "progress_pct": 33
+      "progress_pct": 0
     }
   ],
   "routines": [
@@ -71,11 +71,11 @@
       "sessions": [
         {
           "day": "Tue",
-          "status": "skipped"
+          "status": "pending"
         },
         {
           "day": "Thu",
-          "status": "skipped"
+          "status": "pending"
         }
       ],
       "metrics_total": "",
@@ -90,12 +90,27 @@
       "sessions": [
         {
           "day": "Wed",
-          "status": "done"
+          "status": "pending"
         }
       ],
-      "metrics_total": "0.8h",
+      "metrics_total": "",
       "comparison": "",
-      "done": 1,
+      "done": 0,
+      "total": 1
+    },
+    {
+      "id": "piano-practice",
+      "name": "Piano Practice",
+      "emoji": "\ud83c\udfb9",
+      "sessions": [
+        {
+          "day": "Mon",
+          "status": "pending"
+        }
+      ],
+      "metrics_total": "",
+      "comparison": "",
+      "done": 0,
       "total": 1
     },
     {
@@ -105,16 +120,16 @@
       "sessions": [
         {
           "day": "Tue",
-          "status": "skipped"
+          "status": "pending"
         },
         {
           "day": "Thu",
-          "status": "done"
+          "status": "pending"
         }
       ],
       "metrics_total": "",
       "comparison": "",
-      "done": 1,
+      "done": 0,
       "total": 2
     },
     {
@@ -124,28 +139,28 @@
       "sessions": [
         {
           "day": "Mon",
-          "status": "done"
+          "status": "pending"
         },
         {
           "day": "Wed",
-          "status": "skipped"
+          "status": "pending"
         },
         {
           "day": "Sat",
-          "status": "done"
+          "status": "pending"
         }
       ],
       "metrics_total": "",
       "comparison": "",
-      "done": 2,
+      "done": 0,
       "total": 3
     }
   ],
   "spirit": {
-    "state": "tired",
+    "state": "dormant",
     "emoji": "\ud83d\udc2c",
     "title": "\ud83d\udc2c Spring Dolphin",
-    "image": "assets/tired.webp",
-    "description": "Your spring dolphin floats belly-up in the grey drizzle \u2014 one fin up, fog over the hills, running on fumes."
+    "image": "assets/dormant.webp",
+    "description": "Your spring dolphin sleeps underwater beneath the moon and stars \u2014 still, quiet, nothing planned."
   }
 }
