@@ -1,0 +1,151 @@
+{
+  "generated_at": "2026-12-06T02:00:38.084147-03:00",
+  "week_start": "2026-11-29",
+  "week_label": "November 29 - December 05, 2026",
+  "last_updated": "Sunday, December 06, 2026 at 02:00",
+  "stats": {
+    "completed": 4.776190476190476,
+    "planned": 10,
+    "display": "4.8 / 10"
+  },
+  "daily": {
+    "Sunday": {
+      "status": "empty",
+      "completed": 0,
+      "total": 0
+    },
+    "Monday": {
+      "status": "done",
+      "completed": 1,
+      "total": 1
+    },
+    "Tuesday": {
+      "status": "missed",
+      "completed": 0,
+      "total": 2
+    },
+    "Wednesday": {
+      "status": "partial",
+      "completed": 1,
+      "total": 2
+    },
+    "Thursday": {
+      "status": "partial",
+      "completed": 1,
+      "total": 2
+    },
+    "Friday": {
+      "status": "empty",
+      "completed": 0,
+      "total": 0
+    },
+    "Saturday": {
+      "status": "done",
+      "completed": 1,
+      "total": 1
+    }
+  },
+  "goals": [
+    {
+      "name": "Claude Architect Study",
+      "emoji": "\ud83c\udf93",
+      "status": "pending",
+      "accumulated": "186min",
+      "target": "420min",
+      "progress_pct": 44
+    },
+    {
+      "name": "Wind-Down Routine",
+      "emoji": "\ud83c\udf19",
+      "status": "pending",
+      "accumulated": "2 nights",
+      "target": "6 nights",
+      "progress_pct": 33
+    }
+  ],
+  "routines": [
+    {
+      "id": "basic-workout",
+      "name": "Basic Workout",
+      "emoji": "\ud83d\udcaa",
+      "sessions": [
+        {
+          "day": "Tue",
+          "status": "skipped"
+        },
+        {
+          "day": "Thu",
+          "status": "skipped"
+        }
+      ],
+      "metrics_total": "",
+      "comparison": "",
+      "done": 0,
+      "total": 2
+    },
+    {
+      "id": "music-practice",
+      "name": "Music Practice",
+      "emoji": "\ud83c\udfb7",
+      "sessions": [
+        {
+          "day": "Wed",
+          "status": "done"
+        }
+      ],
+      "metrics_total": "0.8h",
+      "comparison": "",
+      "done": 1,
+      "total": 1
+    },
+    {
+      "id": "rock-climbing",
+      "name": "Rock Climbing",
+      "emoji": "\ud83e\uddd7",
+      "sessions": [
+        {
+          "day": "Tue",
+          "status": "skipped"
+        },
+        {
+          "day": "Thu",
+          "status": "done"
+        }
+      ],
+      "metrics_total": "",
+      "comparison": "",
+      "done": 1,
+      "total": 2
+    },
+    {
+      "id": "yoga",
+      "name": "Yoga",
+      "emoji": "\ud83e\uddd8",
+      "sessions": [
+        {
+          "day": "Mon",
+          "status": "done"
+        },
+        {
+          "day": "Wed",
+          "status": "skipped"
+        },
+        {
+          "day": "Sat",
+          "status": "done"
+        }
+      ],
+      "metrics_total": "",
+      "comparison": "",
+      "done": 2,
+      "total": 3
+    }
+  ],
+  "spirit": {
+    "state": "tired",
+    "emoji": "\ud83d\udc2c",
+    "title": "\ud83d\udc2c Spring Dolphin",
+    "image": "assets/tired.webp",
+    "description": "Your spring dolphin floats belly-up in the grey drizzle \u2014 one fin up, fog over the hills, running on fumes."
+  }
+}
