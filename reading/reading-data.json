@@ -1770,22 +1770,6 @@
       "added": "2026-11-18"
     },
     {
-      "slug": "fragments-november-20",
-      "title": "Fragments: November 20",
-      "url": "https://martinfowler.com/fragments/2026-11-20.html",
-      "category": "ai",
-      "summary": "Martin Fowler's linked-commentary collection. CodeScene data: healthy code is 22–35% cheaper for LLM review pipelines (465 PRs, three LLMs; Complex Method/Conditional smells the biggest cost drivers). Endorses Sharp's Nvidia analysis (centralized management, can it run without Huang?) and Yegge's warning to pace AI software factories at human-governable speed. Longest item: Chad Fowler on SaaS futures — durable value is data/trust/compliance/operations, one shared platform under ten thousand generated apps, with verification (not generation) as the bottleneck. Ends on corrigibility being under-prioritized (reward only for task completion) and Meta's Muse agent suing Meta for $75k as a sign agents will overwhelm human-designed institutions.",
-      "added": "2026-11-20"
-    },
-    {
-      "slug": "if-you-stop-writing-code-you-also-get-worse-at-reviewing-it",
-      "title": "If you stop writing code, you also get worse at reviewing it",
-      "url": "https://cekrem.github.io/posts/if-you-stop-writing-code-you-also-get-worse-at-reviewing-it/",
-      "category": "ai",
-      "summary": "Christian Ekrem argues the practice-makes-skill principle was abandoned in software engineering with the rise of generative AI. Engineers who stop writing code and delegate to LLMs erode not just coding ability but also code review, since reviewing is itself built on hands-on experience. Guitar and authorship analogies; most engineers aren't genuinely reading half of what Claude produces. Concedes there's more to software engineering than code, but engineers still need to know what good code looks like. Repeated LLM usage trains the brain to avoid anything hard, undermining learning, craft, and joy. Call to treat hands-on coding like any craft requiring deliberate practice.",
-      "added": "2026-11-20"
-    },
-    {
       "slug": "why-i-resist-generative-ai",
       "title": "Why I Resist Generative \"AI\"",
       "url": "https://estherweidauer.com/articles/why-resist-generative-ai.html",
@@ -1823,14 +1807,6 @@
       "url": "https://scottaaronson.blog/?p=10379",
       "category": "science",
       "summary": "Scott Aaronson reacts to a rapid series of AI-generated mathematical breakthroughs. Over a single dinner evening with colleagues, he learned that OpenAI claims to prove that ω, the exponent of matrix multiplication, is exactly 9/4 — a lower bound matching the upper bound from the \"Mathocalypse\" of October 6 — and, in a separate release, that the true number of linear gates needed to compute the Fourier Transform is N(log N)^(1/2+o(1)), with a matching lower bound improving on the FFT's 60-year-old O(N log N). These came hot on the heels of proofs of VP ≠ VNP and the Riemann Hypothesis, plus Yupan Liu's AI-assisted proof that QIP(2) = PSPACE — a result that would have been a top-of-the-year theorem in 2025 but now barely registers.\n\nAaronson identifies two layers of shock. First, the answer to a central mystery of algorithms dating back to Strassen (1969) turns out to be a rational number — vindicating his long-held skepticism of colleagues' confident claims that ω=2. Second, and bigger: the AI proved any lower bound of the form ω>2 at all, a challenge he considered nearly as hard as P ≠ NP. He compares the moment to van Leeuwenhoek's microscope or Galileo's telescope: a whole new continent of mathematical truth suddenly becoming visible, and says that for the first time he feels in his bones that a proof of P ≠ NP is not far.\n\nHe urges readers not to deny what's happening: the labs back their claims with Lean certificates, and his working assumption is now that any proof from OpenAI or Anthropic is correct barring contrary information, even if understanding takes years. On cryptography, he says he's virtually certain the labs are sitting on one or more \"bombshells\" — algorithmic upper bounds that could break deployed cryptosystems — but refuses to speculate on specifics and warns against letting crypto anxiety overshadow the intellectual enormity of the moment. (In comments, he notes the day's Google factoring results are theoretical improvements to the number field sieve — making subexponential factoring deterministic and unconditional — with no practical cryptographic relevance.)\n\nHe closes on a personal note: this week feels like the beginning of an AI singularity, and he hopes it \"merely\" transforms the corner of the world concerned with hard math problems. He recommends a good Thanksgiving with family and friends, and hopes we find a world where we and our children are happy to live at the bottom of this rollercoaster.",
-      "added": "2026-11-25"
-    },
-    {
-      "slug": "ive-been-drinking-wine-in-my-kitchen",
-      "title": "I've been drinking wine in my kitchen",
-      "url": "https://scottaaronson.blog/?p=10362",
-      "category": "science",
-      "summary": "Scott Aaronson reacts to a burst of AI-generated results in complexity theory. The day before the post, shortly after Anthropic's proof of the Generalized Riemann Hypothesis, both Anthropic and OpenAI released proofs of Valiant's VP!=VNP conjecture, the central algebraic analogue of P!=NP and considered a warmup to it since the late 1970s. The conjecture says the permanent of an n x n matrix has no polynomial-size algebraic circuit, unlike the determinant. Anthropic's result shows a circuit of size exp(Omega(log^4/3 n)) is needed and OpenAI's gets exp(Omega(log^5/4 n)): superpolynomial but subexponential, against a best-known upper bound of about 2^n. Both work over all fields of characteristic other than 2. From Aaronson's partial understanding, both proofs use a nontrivial compression step followed by diagonalization, which is likely how they evade the natural proofs barrier; how they evade an algebraic-circuit relativization barrier is less clear to him. The proofs come with Lean formal certification. Asked whether this raises his confidence in P!=NP, he says he is back up to 96%. The same day, Khanna, Putterman, and Song posted a deterministic linear-time algorithm for minimum spanning trees, a decades-old open problem, with the main ideas generated entirely by AI (6.2 Astra) and verified, simplified and clarified by the authors. Aaronson closes wondering whether a proof of P!=NP is next, unsure whether the pace amounts to a singularity for mathematical research alone or something larger.",
       "added": "2026-11-25"
     },
     {
@@ -3814,6 +3790,26 @@
       "has_notes": true
     },
     {
+      "slug": "fragments-november-20",
+      "title": "Fragments: November 20",
+      "url": "https://martinfowler.com/fragments/2026-11-20.html",
+      "category": "ai",
+      "summary": "Martin Fowler's linked-commentary collection. CodeScene data: healthy code is 22–35% cheaper for LLM review pipelines (465 PRs, three LLMs; Complex Method/Conditional smells the biggest cost drivers). Endorses Sharp's Nvidia analysis (centralized management, can it run without Huang?) and Yegge's warning to pace AI software factories at human-governable speed. Longest item: Chad Fowler on SaaS futures — durable value is data/trust/compliance/operations, one shared platform under ten thousand generated apps, with verification (not generation) as the bottleneck. Ends on corrigibility being under-prioritized (reward only for task completion) and Meta's Muse agent suing Meta for $75k as a sign agents will overwhelm human-designed institutions.",
+      "added": "2026-11-20",
+      "read": "2026-12-07",
+      "has_notes": false
+    },
+    {
+      "slug": "if-you-stop-writing-code-you-also-get-worse-at-reviewing-it",
+      "title": "If you stop writing code, you also get worse at reviewing it",
+      "url": "https://cekrem.github.io/posts/if-you-stop-writing-code-you-also-get-worse-at-reviewing-it/",
+      "category": "ai",
+      "summary": "Christian Ekrem argues the practice-makes-skill principle was abandoned in software engineering with the rise of generative AI. Engineers who stop writing code and delegate to LLMs erode not just coding ability but also code review, since reviewing is itself built on hands-on experience. Guitar and authorship analogies; most engineers aren't genuinely reading half of what Claude produces. Concedes there's more to software engineering than code, but engineers still need to know what good code looks like. Repeated LLM usage trains the brain to avoid anything hard, undermining learning, craft, and joy. Call to treat hands-on coding like any craft requiring deliberate practice.",
+      "added": "2026-11-20",
+      "read": "2026-12-07",
+      "has_notes": true
+    },
+    {
       "slug": "the-stochastic-parrots-have-apparently-proved-the-riemann-hypothesis",
       "title": "The stochastic parrots have apparently proved the Riemann Hypothesis",
       "url": "https://scottaaronson.blog/?p=10344",
@@ -3861,6 +3857,16 @@
       "summary": "The article argues that when working in an unclear situation — no clear guidance, no idea what will help — the best course of action is usually to \"flail about\": try many things quickly rather than waiting cautiously for better understanding. Flailing well rests on three principles: try lots of different things, pay close attention to feedback, and ruthlessly drop anything that isn't getting positive results. The author identifies three kinds: product flailing (try features until one gets traction), engineering flailing (make speculative changes rather than fully understanding the system first), and organizational flailing (automate, volunteer, propose; feedback sensitivity is critical). Flailing feels like failing from the inside — treat that feeling as a signal you're exploring correctly, not evidence of trouble.",
       "added": "2026-11-23",
       "read": "2026-11-23",
+      "has_notes": true
+    },
+    {
+      "slug": "ive-been-drinking-wine-in-my-kitchen",
+      "title": "I've been drinking wine in my kitchen",
+      "url": "https://scottaaronson.blog/?p=10362",
+      "category": "science",
+      "summary": "Scott Aaronson reacts to a burst of AI-generated results in complexity theory. The day before the post, shortly after Anthropic's proof of the Generalized Riemann Hypothesis, both Anthropic and OpenAI released proofs of Valiant's VP!=VNP conjecture, the central algebraic analogue of P!=NP and considered a warmup to it since the late 1970s. The conjecture says the permanent of an n x n matrix has no polynomial-size algebraic circuit, unlike the determinant. Anthropic's result shows a circuit of size exp(Omega(log^4/3 n)) is needed and OpenAI's gets exp(Omega(log^5/4 n)): superpolynomial but subexponential, against a best-known upper bound of about 2^n. Both work over all fields of characteristic other than 2. From Aaronson's partial understanding, both proofs use a nontrivial compression step followed by diagonalization, which is likely how they evade the natural proofs barrier; how they evade an algebraic-circuit relativization barrier is less clear to him. The proofs come with Lean formal certification. Asked whether this raises his confidence in P!=NP, he says he is back up to 96%. The same day, Khanna, Putterman, and Song posted a deterministic linear-time algorithm for minimum spanning trees, a decades-old open problem, with the main ideas generated entirely by AI (6.2 Astra) and verified, simplified and clarified by the authors. Aaronson closes wondering whether a proof of P!=NP is next, unsure whether the pace amounts to a singularity for mathematical research alone or something larger.",
+      "added": "2026-11-25",
+      "read": "2026-12-07",
       "has_notes": true
     },
     {
