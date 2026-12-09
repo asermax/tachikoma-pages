@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T02:00:16.017422-03:00",
+  "generated_at": "2026-12-09T02:01:08.062935-03:00",
   "week_start": "2026-12-06",
   "week_label": "December 06 - December 12, 2026",
-  "last_updated": "Tuesday, December 08, 2026 at 02:00",
+  "last_updated": "Wednesday, December 09, 2026 at 02:01",
   "stats": {
-    "completed": 1.6142857142857143,
+    "completed": 1.3785714285714286,
     "planned": 4,
-    "display": "1.6 / 4"
+    "display": "1.4 / 4"
   },
   "daily": {
     "Sunday": {
@@ -50,9 +50,9 @@
       "name": "Claude Architect Study",
       "emoji": "\ud83c\udf93",
       "status": "pending",
-      "accumulated": "43min",
+      "accumulated": "123min",
       "target": "420min",
-      "progress_pct": 10
+      "progress_pct": 29
     },
     {
       "name": "Wind-Down Routine",
@@ -70,10 +70,6 @@
       "emoji": "\ud83d\udcaa",
       "sessions": [
         {
-          "day": "Tue",
-          "status": "pending"
-        },
-        {
           "day": "Thu",
           "status": "pending"
         }
@@ -81,7 +77,7 @@
       "metrics_total": "",
       "comparison": "",
       "done": 0,
-      "total": 2
+      "total": 1
     },
     {
       "id": "music-practice",
@@ -119,10 +115,6 @@
       "emoji": "\ud83e\uddd7",
       "sessions": [
         {
-          "day": "Tue",
-          "status": "pending"
-        },
-        {
           "day": "Thu",
           "status": "pending"
         }
@@ -130,7 +122,7 @@
       "metrics_total": "",
       "comparison": "",
       "done": 0,
-      "total": 2
+      "total": 1
     },
     {
       "id": "yoga",
@@ -139,7 +131,7 @@
       "sessions": [
         {
           "day": "Mon",
-          "status": "pending"
+          "status": "skipped"
         },
         {
           "day": "Wed",
@@ -157,10 +149,10 @@
     }
   ],
   "spirit": {
-    "state": "tired",
+    "state": "critical",
     "emoji": "\ud83d\udc2c",
     "title": "\ud83d\udc2c Spring Dolphin",
-    "image": "assets/tired.webp",
-    "description": "Your spring dolphin floats belly-up in the grey drizzle \u2014 one fin up, fog over the hills, running on fumes."
+    "image": "assets/critical.webp",
+    "description": "Your spring dolphin swims for its life with a shark on its tail \u2014 dark storm clouds, rain, rough sea."
   }
 }
