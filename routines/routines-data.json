@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T02:01:08.062935-03:00",
+  "generated_at": "2026-12-10T02:01:00.007148-03:00",
   "week_start": "2026-12-06",
   "week_label": "December 06 - December 12, 2026",
-  "last_updated": "Wednesday, December 09, 2026 at 02:01",
+  "last_updated": "Thursday, December 10, 2026 at 02:01",
   "stats": {
-    "completed": 1.3785714285714286,
-    "planned": 4,
-    "display": "1.4 / 4"
+    "completed": 1.9190476190476191,
+    "planned": 6,
+    "display": "1.9 / 6"
   },
   "daily": {
     "Sunday": {
@@ -25,9 +25,9 @@
       "total": 0
     },
     "Wednesday": {
-      "status": "empty",
-      "completed": 0,
-      "total": 0
+      "status": "partial",
+      "completed": 1,
+      "total": 2
     },
     "Thursday": {
       "status": "empty",
@@ -86,12 +86,12 @@
       "sessions": [
         {
           "day": "Wed",
-          "status": "pending"
+          "status": "done"
         }
       ],
       "metrics_total": "",
       "comparison": "",
-      "done": 0,
+      "done": 1,
       "total": 1
     },
     {
