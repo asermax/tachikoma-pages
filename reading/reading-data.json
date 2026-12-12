@@ -1914,6 +1914,14 @@
       "added": "2026-12-11"
     },
     {
+      "slug": "debugging-routers",
+      "title": "Debugging Routers",
+      "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+      "category": "ai",
+      "summary": "In this brief post, Armin Ronacher describes using Pi, a terminal-based AI agent, for non-coding troubleshooting—specifically diagnosing and configuring home networking hardware. Because a terminal agent can run on remote servers and even in recovery consoles, it serves as a versatile systems-debugging tool, though debugging one's primary router introduces a practical catch: altering router settings can sever the internet connection the agent relies on to reach its underlying language model.\n\nRonacher illustrates the agent's capabilities with a real-world ISP setup problem. When ISP support was offline and his connection credentials had not yet arrived, Pi inspected his rental modem and located the credentials hidden in plain text within the device's HTML status page in under a minute. When entering those credentials into his Netgear Orbi web interface then triggered a 500 Internal Server Error, the agent traced the failure to malformed data in hidden form inputs.\n\nTo prevent the agent from losing connectivity while modifying router settings, Ronacher recommends connecting a smartphone via USB tethering and prioritizing that interface above Wi-Fi. On macOS, this is configured under System Settings → Network → Set Service Order by dragging iPhone USB above Wi-Fi (a change the agent can also make itself). With internet traffic routed through the phone and local access to the router preserved over Wi-Fi, an informed agent can issue requests over the appropriate network interface to test and validate changes safely.\n\nBeyond resolving active outages or setup bugs, Ronacher highlights general network auditing as another strong use case for AI agents. Allowing the agent to review his existing configuration surfaced several poor settings choices and finally resolved an IPv6 setup issue he had been putting off fixing manually.",
+      "added": "2026-12-12"
+    },
+    {
       "slug": "elizabeth-holmes-did-nothing-wrong",
       "title": "Elizabeth Holmes did nothing wrong",
       "url": "https://evanxmerz.com/post/elizabeth-holmes-did-nothing-wrong/",
