@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T02:01:06.447999-03:00",
+  "generated_at": "2026-12-12T02:01:12.463305-03:00",
   "week_start": "2026-12-06",
   "week_label": "December 06 - December 12, 2026",
-  "last_updated": "Friday, December 11, 2026 at 02:01",
+  "last_updated": "Saturday, December 12, 2026 at 02:01",
   "stats": {
-    "completed": 2.689285714285714,
+    "completed": 2.7514285714285713,
     "planned": 8,
-    "display": "2.7 / 8"
+    "display": "2.8 / 8"
   },
   "daily": {
     "Sunday": {
@@ -58,9 +58,9 @@
       "name": "Wind-Down Routine",
       "emoji": "\ud83c\udf19",
       "status": "pending",
-      "accumulated": "1 nights",
+      "accumulated": "2 nights",
       "target": "6 nights",
-      "progress_pct": 16
+      "progress_pct": 33
     }
   ],
   "routines": [
