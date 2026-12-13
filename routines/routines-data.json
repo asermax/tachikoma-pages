@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-13T02:01:34.142560-03:00",
-  "week_start": "2026-12-06",
-  "week_label": "December 06 - December 12, 2026",
-  "last_updated": "Sunday, December 13, 2026 at 02:01",
+  "generated_at": "2026-12-13T12:05:10.141836-03:00",
+  "week_start": "2026-12-13",
+  "week_label": "December 13 - December 19, 2026",
+  "last_updated": "Sunday, December 13, 2026 at 12:05",
   "stats": {
-    "completed": 2.673809523809524,
-    "planned": 9,
-    "display": "2.7 / 9"
+    "completed": 0,
+    "planned": 0,
+    "display": "0 / 0"
   },
   "daily": {
     "Sunday": {
+      "status": "missed",
+      "completed": 0,
+      "total": 1
+    },
+    "Monday": {
       "status": "empty",
       "completed": 0,
       "total": 0
-    },
-    "Monday": {
-      "status": "missed",
-      "completed": 0,
-      "total": 2
     },
     "Tuesday": {
       "status": "empty",
@@ -25,14 +25,14 @@
       "total": 0
     },
     "Wednesday": {
-      "status": "done",
-      "completed": 2,
-      "total": 2
+      "status": "empty",
+      "completed": 0,
+      "total": 0
     },
     "Thursday": {
-      "status": "missed",
+      "status": "empty",
       "completed": 0,
-      "total": 2
+      "total": 0
     },
     "Friday": {
       "status": "empty",
@@ -40,27 +40,19 @@
       "total": 0
     },
     "Saturday": {
-      "status": "missed",
+      "status": "empty",
       "completed": 0,
-      "total": 1
+      "total": 0
     }
   },
   "goals": [
     {
-      "name": "Claude Architect Study",
-      "emoji": "\ud83c\udf93",
-      "status": "pending",
-      "accumulated": "143min",
-      "target": "420min",
-      "progress_pct": 34
-    },
-    {
       "name": "Wind-Down Routine",
       "emoji": "\ud83c\udf19",
       "status": "pending",
-      "accumulated": "2 nights",
+      "accumulated": "0 nights",
       "target": "6 nights",
-      "progress_pct": 33
+      "progress_pct": 0
     }
   ],
   "routines": [
@@ -70,14 +62,53 @@
       "emoji": "\ud83d\udcaa",
       "sessions": [
         {
+          "day": "Tue",
+          "status": "pending"
+        },
+        {
           "day": "Thu",
-          "status": "skipped"
+          "status": "pending"
         }
       ],
       "metrics_total": "",
       "comparison": "",
       "done": 0,
-      "total": 1
+      "total": 2
+    },
+    {
+      "id": "claude-architect-study",
+      "name": "Claude Architect Study",
+      "emoji": "\ud83c\udf93",
+      "sessions": [
+        {
+          "day": "Sun",
+          "status": "pending"
+        },
+        {
+          "day": "Mon",
+          "status": "pending"
+        },
+        {
+          "day": "Tue",
+          "status": "pending"
+        },
+        {
+          "day": "Wed",
+          "status": "pending"
+        },
+        {
+          "day": "Thu",
+          "status": "pending"
+        },
+        {
+          "day": "Fri",
+          "status": "pending"
+        }
+      ],
+      "metrics_total": "",
+      "comparison": "",
+      "done": 0,
+      "total": 6
     },
     {
       "id": "music-practice",
@@ -86,12 +117,12 @@
       "sessions": [
         {
           "day": "Wed",
-          "status": "done"
+          "status": "pending"
         }
       ],
       "metrics_total": "",
       "comparison": "",
-      "done": 1,
+      "done": 0,
       "total": 1
     },
     {
@@ -101,7 +132,7 @@
       "sessions": [
         {
           "day": "Mon",
-          "status": "skipped"
+          "status": "pending"
         }
       ],
       "metrics_total": "",
@@ -115,14 +146,18 @@
       "emoji": "\ud83e\uddd7",
       "sessions": [
         {
+          "day": "Tue",
+          "status": "pending"
+        },
+        {
           "day": "Thu",
-          "status": "skipped"
+          "status": "pending"
         }
       ],
       "metrics_total": "",
       "comparison": "",
       "done": 0,
-      "total": 1
+      "total": 2
     },
     {
       "id": "yoga",
@@ -131,11 +166,11 @@
       "sessions": [
         {
           "day": "Mon",
-          "status": "skipped"
+          "status": "pending"
         },
         {
           "day": "Wed",
-          "status": "done"
+          "status": "pending"
         },
         {
           "day": "Sat",
@@ -144,15 +179,15 @@
       ],
       "metrics_total": "",
       "comparison": "",
-      "done": 1,
+      "done": 0,
       "total": 3
     }
   ],
   "spirit": {
-    "state": "critical",
+    "state": "dormant",
     "emoji": "\ud83d\udc2c",
     "title": "\ud83d\udc2c Spring Dolphin",
-    "image": "assets/critical.webp",
-    "description": "Your spring dolphin swims for its life with a shark on its tail \u2014 dark storm clouds, rain, rough sea."
+    "image": "assets/dormant.webp",
+    "description": "Your spring dolphin sleeps underwater beneath the moon and stars \u2014 still, quiet, nothing planned."
   }
 }
