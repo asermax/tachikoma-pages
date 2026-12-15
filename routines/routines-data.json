@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T02:02:14.260573-03:00",
+  "generated_at": "2026-12-15T02:00:20.805648-03:00",
   "week_start": "2026-12-13",
   "week_label": "December 13 - December 19, 2026",
-  "last_updated": "Monday, December 14, 2026 at 02:02",
+  "last_updated": "Tuesday, December 15, 2026 at 02:00",
   "stats": {
-    "completed": 1,
-    "planned": 1,
-    "display": "1 / 1"
+    "completed": 5.0,
+    "planned": 5,
+    "display": "5 / 5"
   },
   "daily": {
     "Sunday": {
@@ -15,9 +15,9 @@
       "total": 1
     },
     "Monday": {
-      "status": "empty",
-      "completed": 0,
-      "total": 0
+      "status": "done",
+      "completed": 3,
+      "total": 3
     },
     "Tuesday": {
       "status": "empty",
@@ -50,9 +50,9 @@
       "name": "Wind-Down Routine",
       "emoji": "\ud83c\udf19",
       "status": "pending",
-      "accumulated": "0 nights",
+      "accumulated": "1 nights",
       "target": "6 nights",
-      "progress_pct": 0
+      "progress_pct": 16
     }
   ],
   "routines": [
@@ -86,7 +86,7 @@
         },
         {
           "day": "Mon",
-          "status": "pending"
+          "status": "done"
         },
         {
           "day": "Tue",
@@ -105,9 +105,9 @@
           "status": "pending"
         }
       ],
-      "metrics_total": "80min",
+      "metrics_total": "125min",
       "comparison": "",
-      "done": 1,
+      "done": 2,
       "total": 6
     },
     {
@@ -132,12 +132,12 @@
       "sessions": [
         {
           "day": "Mon",
-          "status": "pending"
+          "status": "done"
         }
       ],
-      "metrics_total": "",
+      "metrics_total": "0.8h",
       "comparison": "",
-      "done": 0,
+      "done": 1,
       "total": 1
     },
     {
@@ -166,7 +166,7 @@
       "sessions": [
         {
           "day": "Mon",
-          "status": "pending"
+          "status": "done"
         },
         {
           "day": "Wed",
@@ -179,7 +179,7 @@
       ],
       "metrics_total": "",
       "comparison": "",
-      "done": 0,
+      "done": 1,
       "total": 3
     }
   ],
