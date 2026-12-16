@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enforcement and handoff patterns | Claude Architect Foundations | Tachikoma Pages</title>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/study.css">
+</head>
+<body>
+<div class="layout">
+<button class="menu-toggle">☰ Topics</button>
+<nav class="menu">
+<h2>Study</h2>
+<div class="course">Claude Architect Foundations</div>
+<div class="meta" style="font-size:.8rem;margin:.2rem 0 .6rem">Stage 5, Wed Dec 16</div>
+<ol></ol>
+</nav>
+<main>
+<a class="back" href="../index.html">← Tachikoma Pages</a>
+<div class="kicker">1.4</div><h1>Enforcement and handoff patterns</h1><div class="meta">10 min · Guide: 1.4 Enforcement and handoff</div><div class="meta" data-done style="margin-top:.8rem"></div><section><h2>Guide wording, Task Statement 1.4</h2><ul><li><b>Programmatic enforcement</b> (hooks, prerequisite gates) vs <b>prompt-based guidance</b> for ordering.</li><li>Deterministic compliance is required where a miss costs something: identity verification before financial operations. Prompts alone have a non-zero failure rate.</li><li><b>Structured handoff</b> for mid-process escalation: customer details, root cause, recommended actions.</li></ul></section><section><h2>Skills listed</h2><ul><li>Prerequisites that block downstream calls until earlier steps completed: <code>process_refund</code> blocked until <code>get_customer</code> returned a verified ID.</li><li>Split a multi-concern request into distinct items, investigate each in parallel with shared context, then synthesize one resolution.</li><li>Handoff summary for a human who <b>cannot see the transcript</b>: customer ID, root cause, refund amount, recommended action.</li></ul></section><section><h2>Exercise 1, items 4 and 5 (the concepts)</h2><ul><li><b>4.</b> A hook blocks a tool call that breaks a business rule and escalates. PreToolUse, deny, reason names the rule, plus an escalation path (a <code>request_review</code> tool or a human handoff message).</li><li><b>5.</b> A message with several issues: the agent splits them, handles each, merges the results. Decompose, parallel investigation, synthesize. Each item keeps its own status.</li></ul></section><section><h2>Handoff summary fields</h2><pre><code>{
+  "customer_id": "cus_123",
+  "root_cause": "Duplicate charge on 2026-12-14, order 8841",
+  "refund_amount": 5795.67,
+  "recommended_action": "Refund one charge, keep the other",
+  "attempted": ["process_refund blocked: amount over $500 limit"],
+  "confidence": "high"
+}</code></pre></section><aside class="trap"><strong>Exam wording</strong><p>Handoff summaries are not taught by any course. Only the guide and Exercise 1. The human on the other side has no transcript: the summary has to stand alone.</p></aside><section><h2>Self-check</h2><details><summary>Identity check before a refund. Prompt or hook, and why?</summary><p>Hook. Prompts have a non-zero failure rate and this needs a guarantee.</p></details><details><summary>Four fields of a handoff summary?</summary><p>Customer ID, root cause, amount, recommended action.</p></details><details><summary>What do you add so the human knows what already happened?</summary><p>What was attempted, with partial results.</p></details></section>
+<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send("Study check (Claude Architect, 1.4): ask me 3 questions about enforcement gates and handoff summaries with letter buttons, one at a time.")">Ask Tachi</button></div>
+<div class="pager"></div>
+</main>
+</div>
+<script src="../assets/tachikoma.js?v=4e37b477ab801357"></script>
+<script src="../assets/study.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How we built our multi-agent research system | Claude Architect Foundations | Tachikoma Pages</title>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/study.css">
+</head>
+<body>
+<div class="layout">
+<button class="menu-toggle">☰ Topics</button>
+<nav class="menu">
+<h2>Study</h2>
+<div class="course">Claude Architect Foundations</div>
+<div class="meta" style="font-size:.8rem;margin:.2rem 0 .6rem">Stage 5, Wed Dec 16</div>
+<ol></ol>
+</nav>
+<main>
+<a class="back" href="../index.html">← Tachikoma Pages</a>
+<div class="kicker">1.2 and 1.3</div><h1>How we built our multi-agent research system</h1><div class="meta">25 min · Guide: 1.2 Coordinator and subagents</div><div class="meta" data-done style="margin-top:.8rem"></div><section><h2>Source</h2><p><a href="https://www.anthropic.com/engineering/multi-agent-research-system" target="_blank" rel="noopener">https://www.anthropic.com/engineering/multi-agent-research-system</a>. Read it once end to end, then come back to these notes.</p></section><section><h2>Architecture</h2><ul><li><b>Orchestrator-worker</b>: a lead agent coordinates, specialized subagents run in parallel. The guide calls it <b>hub and spoke</b>.</li><li>Query goes to a <code>LeadResearcher</code>, which plans with extended thinking and saves the plan to Memory because context past 200k tokens gets truncated.</li><li>The lead spawns subagents. Each searches, evaluates results with interleaved thinking, and returns condensed findings. The lead synthesizes and decides whether to research more. A <code>CitationAgent</code> adds citations at the end.</li><li>"The essence of search is compression." Subagents <b>compress</b>: each has its own context window and hands the lead the tokens that matter.</li><li>Separation of concerns: distinct tools, prompts and trajectories per subagent reduce path dependency.</li></ul></section><section><h2>Tokens</h2><ul><li>Token usage alone explained 80% of the variance on BrowseComp. Tokens, tool calls and model choice explained 95%.</li><li>Agents use about <b>4×</b> the tokens of chat. Multi-agent systems about <b>15×</b>.</li><li>Opus 4 lead plus Sonnet 4 subagents beat single-agent Opus 4 by 90%.</li><li>Poor fit for tasks that need shared context or many dependencies, like most coding.</li></ul></section><section><h2>Delegation: objectives, not steps</h2><ul><li>Each subagent gets an <b>objective, an output format, guidance on tools and sources, and clear task boundaries</b>.</li><li>Vague tasks duplicated work and left gaps. Example: one subagent on the 2021 chip crisis while two overlapped on 2025 supply chains. That is the guide's "overly narrow decomposition" risk, seen from the other side.</li><li>Effort scales with complexity: 1 agent for fact-finding, 2 to 4 for a comparison, 10+ for complex research.</li><li>Start broad, then narrow. Look at all tools first and prefer specialized ones.</li></ul></section><section><h2>Production lessons</h2><ul><li>The lead runs 3 to 5 subagents in parallel, and subagents use 3+ tools in parallel. Up to 90% less research time.</li><li><b>Errors compound</b>. Agents are stateful and long-running. Resume from the failure point, add retry logic and checkpoints.</li><li>Sync execution today: simple coordination, but the lead cannot steer subagents and one slow subagent blocks the whole run. Async adds coordination, state-consistency and error-propagation problems.</li><li>Have subagents write output to the filesystem and return references. Less "game of telephone".</li><li>Small changes to the lead cascade into big behavior changes.</li></ul></section><aside class="trap"><strong>Exam wording</strong><ul><li>The post never says "Task tool" or "hub and spoke". Those are the guide's terms for the same design.</li><li>Guide: route all subagent communication <b>through the coordinator</b>, for observability, consistent error handling, and controlled information flow. Subagents do not talk to each other directly.</li></ul></aside><section><h2>Self-check</h2><details><summary>What four things does the lead give every subagent?</summary><p>Objective, output format, tool and source guidance, task boundaries.</p></details><details><summary>Tokens: agents vs chat, multi-agent vs chat?</summary><p>About 4× and about 15×.</p></details><details><summary>Why route everything through the coordinator?</summary><p>Observability, consistent error handling, controlled information flow.</p></details></section>
+<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send("Study check (Claude Architect, 1.2): ask me 4 questions about the multi-agent research system post (orchestrator-worker, isolated context, delegation, token cost) with letter buttons, one at a time.")">Ask Tachi</button></div>
+<div class="pager"></div>
+</main>
+</div>
+<script src="../assets/tachikoma.js?v=4e37b477ab801357"></script>
+<script src="../assets/study.js"></script>
+</body>
+</html>

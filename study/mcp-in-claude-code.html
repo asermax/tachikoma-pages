@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MCP primitives recap and MCP in Claude Code | Claude Architect Foundations | Tachikoma Pages</title>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/study.css">
+</head>
+<body>
+<div class="layout">
+<button class="menu-toggle">☰ Topics</button>
+<nav class="menu">
+<h2>Study</h2>
+<div class="course">Claude Architect Foundations</div>
+<div class="meta" style="font-size:.8rem;margin:.2rem 0 .6rem">Stage 5, Wed Dec 16</div>
+<ol></ol>
+</nav>
+<main>
+<a class="back" href="../index.html">← Tachikoma Pages</a>
+<div class="kicker">2.4 · slipped from Dec 15</div><h1>MCP primitives recap and MCP in Claude Code</h1><div class="meta">10 min · Guide: 2.4 MCP servers in Claude Code</div><div class="meta" data-done style="margin-top:.8rem"></div><section><h2>Primitives (2 min)</h2><ul><li><b>Tools</b>: functions the <em>model</em> controls. <code>tools/list</code>, <code>tools/call</code>, <code>inputSchema</code>, optional <code>outputSchema</code>.</li><li><b>Resources</b>: read-only data the <em>application</em> controls, found by URI, with a MIME type. Good for catalogs: docs trees, schemas, issue summaries.</li><li><b>Prompts</b>: templates the <em>user</em> controls, like slash commands. <code>prompts/get</code>.</li><li>Host (Claude Code) opens one client per server. JSON-RPC over stdio (local) or Streamable HTTP (remote).</li></ul></section><section><h2>Installation scopes in Claude Code (8 min)</h2><table><tr><th>Scope</th><th>Loads in</th><th>Shared</th><th>Stored in</th></tr><tr><td>Local (default for <code>claude mcp add</code>)</td><td>this project</td><td>no</td><td><code>~/.claude.json</code> under the project path</td></tr><tr><td>Project (<code>--scope project</code>)</td><td>this project</td><td>yes, via git</td><td><code>.mcp.json</code> at the repo root</td></tr><tr><td>User (<code>--scope user</code>)</td><td>all your projects</td><td>no</td><td><code>~/.claude.json</code></td></tr></table></section><ul><li>Precedence: Local, then Project, then User. Duplicate names: the whole entry from the winning scope is used, fields are not merged.</li><li>Project servers from <code>.mcp.json</code> need approval in an interactive session. A cloned repo cannot approve its own servers.</li><li><b>Env expansion in <code>.mcp.json</code></b> works in <code>command</code>, <code>args</code>, <code>env</code>, <code>url</code>, <code>headers</code>. Two forms: <code>${VAR}</code> and <code>${VAR:-default}</code>.</li><li>A variable set to an empty string counts as set, so the default is not used. Unset it to get the default.</li><li>Credential variables like <code>ANTHROPIC_API_KEY</code> expand as empty in a remote server's <code>url</code> and <code>headers</code> so a bad server cannot exfiltrate them.</li><li>Resources are referenced as <code>@server:protocol://path</code> and fetched as attachments.</li><li>Tool search is on by default: only names plus server instructions load at startup, definitions load when <code>ToolSearch</code> retrieves them.</li></ul><aside class="trap"><strong>Exam wording</strong><p>The guide says tools from all configured servers are discovered at connection time and available at once. Current docs defer definitions to tool search. <b>Answer per the guide.</b></p></aside><section><h2>Self-check</h2><details><summary>Which scope is the default for claude mcp add, and where does it live?</summary><p>Local, in <code>~/.claude.json</code> under the current project path.</p></details><details><summary><code>${API_BASE_URL:-https://api.example.com}</code> and API_BASE_URL is set to "". What URL is used?</summary><p>Empty string. The default only applies when the variable is unset.</p></details><details><summary>Tools, resources, prompts: who controls each?</summary><p>Model, application, user.</p></details></section>
+<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send("Study check (Claude Architect, 2.4): ask me 3 questions about MCP primitives and Claude Code MCP scopes with letter buttons, one at a time.")">Ask Tachi</button></div>
+<div class="pager"></div>
+</main>
+</div>
+<script src="../assets/tachikoma.js?v=4e37b477ab801357"></script>
+<script src="../assets/study.js"></script>
+</body>
+</html>

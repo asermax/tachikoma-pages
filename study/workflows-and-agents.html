@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Workflows vs agents, decomposition patterns | Claude Architect Foundations | Tachikoma Pages</title>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/study.css">
+</head>
+<body>
+<div class="layout">
+<button class="menu-toggle">☰ Topics</button>
+<nav class="menu">
+<h2>Study</h2>
+<div class="course">Claude Architect Foundations</div>
+<div class="meta" style="font-size:.8rem;margin:.2rem 0 .6rem">Stage 5, Wed Dec 16</div>
+<ol></ol>
+</nav>
+<main>
+<a class="back" href="../index.html">← Tachikoma Pages</a>
+<div class="kicker">1.6</div><h1>Workflows vs agents, decomposition patterns</h1><div class="meta">20 min · Guide: 1.6 Task decomposition</div><div class="meta" data-done style="margin-top:.8rem"></div><section><h2>Source</h2><p>Building with the Claude API, lessons 61 to 67 (Academy, watch the videos). Companion reading: <a href="https://www.anthropic.com/engineering/building-effective-agents" target="_blank" rel="noopener">Building effective agents</a>.</p></section><section><h2>Definitions</h2><ul><li><b>Agentic systems</b> is the umbrella. <b>Workflows</b>: LLMs and tools follow predefined code paths. <b>Agents</b>: the LLM directs its own process and tool use.</li><li>Workflows give predictability for well-defined tasks. Agents give flexibility when the steps cannot be known upfront, at the price of latency and cost.</li><li>Simplest thing first. Often one LLM call with retrieval and examples is enough.</li></ul></section><section><h2>Patterns</h2><table><tr><th>Pattern</th><th>Shape</th><th>Use when</th></tr><tr><td>Prompt chaining</td><td>Fixed sequence, each call uses the last output, programmatic gates between steps</td><td>Steps are known. Per-file review then a cross-file pass.</td></tr><tr><td>Routing</td><td>Classify, hand to a specialist</td><td>Input types are distinct. Easy to Haiku, hard to Sonnet.</td></tr><tr><td>Parallelization</td><td><b>Sectioning</b> (independent subtasks) or <b>voting</b> (same task several times)</td><td>Subtasks are independent, or you want majority agreement.</td></tr><tr><td>Orchestrator-workers</td><td>Lead splits the task at runtime, workers execute, lead synthesizes</td><td>Subtasks not known in advance. Multi-file code changes.</td></tr><tr><td>Evaluator-optimizer</td><td>One LLM generates, another critiques, loop</td><td>Clear evaluation criteria and the LLM can give the feedback.</td></tr><tr><td>Autonomous agent</td><td>Tools plus environment feedback in a loop</td><td>Ground truth from the environment, a stopping condition.</td></tr></table></section><section><h2>Decomposition, per the guide</h2><ul><li><b>Prompt chaining</b> for predictable multi-aspect reviews: each file alone, then a cross-file integration pass. Avoids attention dilution.</li><li><b>Dynamic decomposition</b> for open-ended investigation: subtasks come from what each step discovers.</li><li>"Add tests to a legacy codebase": map the structure, find high-impact areas, build a prioritized plan that adapts as dependencies show up.</li></ul></section><aside class="trap"><strong>Exam wording</strong><p>The course prefers workflows over agents. The exam expects dynamic decomposition when steps are unknown. The answer is "depends on whether the steps are known".</p></aside><section><h2>Self-check</h2><details><summary>Workflow or agent: the LLM decides the next step itself?</summary><p>Agent.</p></details><details><summary>Two variants of parallelization?</summary><p>Sectioning and voting.</p></details><details><summary>Per-file review then cross-file pass. Which pattern and why?</summary><p>Prompt chaining. Steps are known, and splitting avoids attention dilution.</p></details></section>
+<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send("Study check (Claude Architect, 1.6): ask me 4 questions about workflows vs agents and task decomposition patterns with letter buttons, one at a time.")">Ask Tachi</button></div>
+<div class="pager"></div>
+</main>
+</div>
+<script src="../assets/tachikoma.js?v=4e37b477ab801357"></script>
+<script src="../assets/study.js"></script>
+</body>
+</html>

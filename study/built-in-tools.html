@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claude Code built-in tools | Claude Architect Foundations | Tachikoma Pages</title>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/study.css">
+</head>
+<body>
+<div class="layout">
+<button class="menu-toggle">☰ Topics</button>
+<nav class="menu">
+<h2>Study</h2>
+<div class="course">Claude Architect Foundations</div>
+<div class="meta" style="font-size:.8rem;margin:.2rem 0 .6rem">Stage 5, Wed Dec 16</div>
+<ol></ol>
+</nav>
+<main>
+<a class="back" href="../index.html">← Tachikoma Pages</a>
+<div class="kicker">2.5 · slipped from Dec 15</div><h1>Claude Code built-in tools</h1><div class="meta">8 min · Guide: 2.5 Built-in tools</div><div class="meta" data-done style="margin-top:.8rem"></div><section><h2>One line each</h2><table><tr><th>Tool</th><th>Does</th></tr><tr><td>Bash</td><td>Shell command in its own process. <code>cd</code> persists only from a foreground command that exited 0.</td></tr><tr><td>Glob</td><td>Finds files by <b>name</b> pattern (<code>**/*.ts</code>). Ignores <code>.gitignore</code> by default.</td></tr><tr><td>Grep</td><td>Searches file <b>contents</b> (ripgrep). Respects <code>.gitignore</code>. Modes: <code>files_with_matches</code>, <code>content</code>, <code>count</code>.</td></tr><tr><td>Read</td><td>File contents with line numbers. Images come back as images, PDFs over 10 pages need <code>pages</code> (up to 20).</td></tr><tr><td>Write</td><td>Creates or overwrites a whole file.</td></tr><tr><td>Edit</td><td>Exact <code>old_string</code> to <code>new_string</code>. Needs a prior Read, an exact match, and a match that appears exactly once (or <code>replace_all</code>).</td></tr><tr><td>WebFetch</td><td>Fetches a URL and answers Claude's question about it.</td></tr><tr><td>WebSearch</td><td>Titles and URLs only. Does not fetch pages.</td></tr></table></section><section><h2>The exam's built-in tools</h2><ul><li>The guide means Claude Code's Read, Write, Edit, Bash, Grep, Glob. Platform 101's "built-in tools" are API server tools (web search, code execution). Different thing.</li><li><b>Grep for content</b> (callers of a function, error messages, imports). <b>Glob for names</b> (<code>**/*.test.tsx</code>).</li><li><b>Edit fails on a non-unique match</b>: give more context, or fall back to <b>Read plus Write</b> of the whole file.</li><li>Build understanding incrementally: <b>Grep for entry points, then Read along the imports</b>. Do not read every file upfront.</li><li>Tracing a wrapper module: list its exported names, then Grep for each across the codebase.</li></ul></section><aside class="trap"><strong>Exam wording</strong><p>The docs page never says "Read + Write fallback" in those words. It is the guide's phrase for "Edit could not find a unique anchor". Answer per the guide.</p></aside><section><h2>Self-check</h2><details><summary>Find every file named *.test.tsx. Grep or Glob?</summary><p>Glob.</p></details><details><summary>Edit reports the anchor appears 3 times. Two ways out?</summary><p>Longer <code>old_string</code> or <code>replace_all</code>. The guide's fallback: Read the file, then Write it whole.</p></details><details><summary>New codebase. First move?</summary><p>Grep for entry points, then Read along the imports.</p></details></section>
+<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send("Study check (Claude Architect, 2.5): ask me 3 questions about Claude Code built-in tools with letter buttons, one at a time.")">Ask Tachi</button></div>
+<div class="pager"></div>
+</main>
+</div>
+<script src="../assets/tachikoma.js?v=4e37b477ab801357"></script>
+<script src="../assets/study.js"></script>
+</body>
+</html>
