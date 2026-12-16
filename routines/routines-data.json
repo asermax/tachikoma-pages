@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T02:00:20.805648-03:00",
+  "generated_at": "2026-12-16T02:00:46.797567-03:00",
   "week_start": "2026-12-13",
   "week_label": "December 13 - December 19, 2026",
-  "last_updated": "Tuesday, December 15, 2026 at 02:00",
+  "last_updated": "Wednesday, December 16, 2026 at 02:00",
   "stats": {
-    "completed": 5.0,
-    "planned": 5,
-    "display": "5 / 5"
+    "completed": 5.5,
+    "planned": 8,
+    "display": "5.5 / 8"
   },
   "daily": {
     "Sunday": {
@@ -20,9 +20,9 @@
       "total": 3
     },
     "Tuesday": {
-      "status": "empty",
-      "completed": 0,
-      "total": 0
+      "status": "partial",
+      "completed": 1,
+      "total": 3
     },
     "Wednesday": {
       "status": "empty",
@@ -63,7 +63,7 @@
       "sessions": [
         {
           "day": "Tue",
-          "status": "pending"
+          "status": "skipped"
         },
         {
           "day": "Thu",
@@ -147,7 +147,7 @@
       "sessions": [
         {
           "day": "Tue",
-          "status": "pending"
+          "status": "done"
         },
         {
           "day": "Thu",
@@ -156,7 +156,7 @@
       ],
       "metrics_total": "",
       "comparison": "",
-      "done": 0,
+      "done": 1,
       "total": 2
     },
     {
@@ -184,10 +184,10 @@
     }
   ],
   "spirit": {
-    "state": "thriving",
+    "state": "content",
     "emoji": "\ud83e\udeb2",
     "title": "\ud83e\udeb2 Summer Cicada",
-    "image": "assets/thriving.webp",
-    "description": "Your summer cicada launches off the sunlit cedar trunk with golden wings wide open in blazing December sun, full energy."
+    "image": "assets/content.webp",
+    "description": "Your summer cicada perches calmly on warm cedar bark with wings neatly folded under soft afternoon clouds."
   }
 }
