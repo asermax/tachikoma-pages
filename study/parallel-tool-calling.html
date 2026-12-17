@@ -28,7 +28,7 @@
      "is_error": true}
   ]
 }</code></pre></section><aside class="trap"><strong>Exam wording</strong><p>Messages API: <code>is_error</code> inside a <code>tool_result</code> block. MCP: <code>isError</code> on the tool result object. Same intent, different spelling.</p></aside><section><h2>Self-check</h2><details><summary>Three parallel calls return. Where do the results go?</summary><p>One <code>tool_result</code> per call, all in a single user message, each with its matching <code>tool_use_id</code>.</p></details><details><summary>Your loop returns only the first tool_result. What happens?</summary><p>The other two calls never get a result and the API rejects the request.</p></details><details><summary>What goes in an error tool_result?</summary><p>Content with what failed and what to try next, plus <code>is_error: true</code>.</p></details></section>
-<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send("Study check (Claude Architect, 2.2): ask me 3 questions about parallel tool calling and is_error tool results, one at a time, with letter buttons.")">Ask Tachi</button></div>
+<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send(&quot;Study check (Claude Architect, 2.2): ask me 3 questions about parallel tool calling and is_error tool results, one at a time, with letter buttons.&quot;)">Ask Tachi</button></div>
 <div class="pager"></div>
 </main>
 </div>
