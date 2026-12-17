@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Official sample questions | Claude Architect Foundations | Tachikoma Pages</title>
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="stylesheet" href="../assets/study.css">
+</head>
+<body>
+<div class="layout">
+<button class="menu-toggle">☰ Topics</button>
+<nav class="menu">
+<h2>Study</h2>
+<div class="course">Claude Architect Foundations</div>
+<div class="meta" style="font-size:.8rem;margin:.2rem 0 .6rem">Stage 6, Thu Dec 17</div>
+<ol></ol>
+</nav>
+<main>
+<a class="back" href="../index.html">← Tachikoma Pages</a>
+<div class="kicker">quiz</div><h1>Official sample questions</h1><div class="meta">60 min · Exam Guide v1.2, section 9, PDF pages 28 to 35 · untimed</div><div class="meta" data-done style="margin-top:.8rem"></div><section><h2>How to run it</h2><p>Open <b>Claude_Certified_Architect_-_Foundations_Exam_Guide.pdf</b> in the vault (<code>reference/</code>) at section 9. Answer each question before reading its explanation. No timer: the point is finding what you would have gotten wrong. Every miss goes into the matching domain note under <em>My notes</em> with the guide's wording.</p></section><section><h2>What is in it</h2><p>12 questions in four scenarios, drawn from the practice test with explanations.</p><ul><li><b>Q1 to Q3</b> Customer support resolution agent. Tool ordering enforcement, tool descriptions and boundaries, escalation criteria. Domains 1, 2, 5.</li><li><b>Q4 to Q6</b> Code generation with Claude Code. Project slash commands, plan mode vs direct execution, <code>.claude/rules/</code> with path globs. Domain 3.</li><li><b>Q7 to Q9</b> Multi-agent research system. Attribution in synthesis, structured error propagation with partial results, scoped cross-role tools for the synthesis agent. Domains 1, 2, 5.</li><li><b>Q10 to Q12</b> Claude Code in CI. Headless analysis in the pipeline, cost reduction, multi-pass review on large pull requests. Domains 3, 4.</li></ul></section><section><h2>Traps you have already met</h2><ul><li>Tool description fixes come before routing layers or consolidation (2.1).</li><li>Programmatic enforcement beats prompts when the order has financial consequences (1.4).</li><li>Few-shot escalation criteria before ML infrastructure (5.2).</li><li>Structured error context: failure type, attempted query, partial results (2.2, 5.3).</li></ul></section><section><h2>After this</h2><p>Friday: targeted self-quiz on today's misses plus Domain 4 and 5 misses (45 min), then light review of the weakest domain and logistics. Notes go in <code>exam-blueprint</code>.</p></section><div class="quiz"><div><div class="t">Run it in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. I read the questions from the guide PDF and send them one at a time.</div></div><button onclick="Tachikoma.send(&quot;Study practice (Claude Architect): the 12 official sample questions from the exam guide, section 9. One at a time with letter buttons, untimed, tell me the answer and why after each, and list what I missed at the end with the domain for each miss.&quot;)">Start the sample questions</button></div><div class="pager"></div>
+</main>
+</div>
+<script src="../assets/tachikoma.js?v=4e37b477ab801357"></script>
+<script src="../assets/study.js?v=3"></script>
+</body>
+</html>
