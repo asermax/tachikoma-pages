@@ -57,3 +57,8 @@ main details p{margin:.5rem 0 0;color:#444}
 
 .watch{display:inline-block;padding:.7rem 1.3rem;background:var(--accent);color:#fff;border-radius:8px;font-weight:700;margin:.4rem 0}
 .watch:hover{background:#5568d6;text-decoration:none;color:#fff}
+
+[data-done]{margin-top:2rem;padding:.9rem 1.1rem;border:1px dashed #c9cdf0;border-radius:8px;background:#fafbff}
+[data-done] label{display:flex;align-items:center;gap:.6rem;font-weight:600;color:var(--ink);cursor:pointer}
+[data-done] input{width:1.25rem;height:1.25rem;accent-color:var(--accent)}
+[data-done] input:checked+*{color:#7c8a6a;text-decoration:line-through}

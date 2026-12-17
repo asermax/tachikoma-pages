@@ -22,6 +22,8 @@
       nav.innerHTML = h;
     }
     var dk = document.querySelector('[data-done]');
+    var pg = document.querySelector('.pager');
+    if (dk && pg && dk.nextElementSibling!==pg) pg.parentNode.insertBefore(dk, pg);
     if (dk && idx>=0){
       var s = PAGES[idx].slug;
       dk.innerHTML = '<label><input type="checkbox" '+(isDone(s)?'checked':'')+'> Done</label>';
