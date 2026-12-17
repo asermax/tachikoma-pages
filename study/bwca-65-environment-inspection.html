@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BWCA L65: Environment inspection | Claude Architect Foundations | Tachikoma Pages</title>
+<title>Environment inspection | Claude Architect Foundations | Tachikoma Pages</title>
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="stylesheet" href="../assets/study.css">
 </head>
@@ -18,11 +18,17 @@
 </nav>
 <main>
 <a class="back" href="../index.html">← Tachikoma Pages</a>
-<div class="kicker">BWCA section 9 · video lesson · link only</div><h1>Environment inspection</h1><div class="meta">3 min · Building with the Claude API, lesson  L65 · Guide: 1.6</div><div class="meta" data-done style="margin-top:.8rem"></div>
-<section><h2>Watch</h2><p>The lesson text sits behind the Claude Academy login, so this page only has the link. Sign in, watch, then come back for the check.</p><p><a class="watch" href="https://academy.claude.com/courses/building-with-the-claude-api/environment-inspection" target="_blank" rel="noopener">Open the lesson on Claude Academy ↗</a></p></section>
-<section><h2>What it covers</h2><p>Letting the agent look at its own environment (files, tool results) before deciding the next step. From the lesson title and the course outline. Content not yet extracted.</p></section>
-<section><h2>After watching</h2><ul><li>Add the key idea as a dated line under <em>My notes</em> in <b>building-with-the-claude-api</b> (<code>[[environment inspection]]</code> level detail is not needed, one line is).</li><li>Rate it in the session log.</li></ul></section>
-<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send(&quot;Study check (Claude Architect, BWCA  L65 Environment inspection): ask me 3 questions about environment inspection with letter buttons, one at a time, tell me the answer and why after each.&quot;)">Ask Tachi</button></div>
+<div class="kicker">BWCA section 9 · lesson L65</div><h1>Environment inspection</h1><div class="meta">5 min · Building with the Claude API, lesson L65 · Guide: 1.6</div><div class="meta" data-done style="margin-top:.8rem"></div>
+<section><h2>Source</h2><p><a href="https://academy.claude.com/courses/building-with-the-claude-api/environment-inspection" target="_blank" rel="noopener">Lesson on Claude Academy</a> · <a href="https://www.youtube.com/watch?v=Q0DK7drUKJA" target="_blank" rel="noopener">video on YouTube</a>. Companion page: <a href="workflows-and-agents.html">Workflows vs agents, decomposition patterns</a>.</p></section>
+<section><h2>Core idea</h2><p>Claude runs blind unless every action returns something that shows what happened.</p></section>
+<section><h2>Why it matters</h2><p>With computer use, every click or keystroke returns a screenshot. A click might navigate, open a menu, or do nothing. Without seeing the result Claude cannot tell success from failure or what the new state is.</p></section>
+<section><h2>Read before write</h2><p>Before editing a file, Claude reads it. Asked to add an <code>/items</code> route to <code>main.py</code>, it reads the file first, then makes a change that fits the existing structure.</p></section>
+<section><h2>System prompts for inspection</h2><p>For a video agent: use bash to run whisper.cpp and produce timestamped captions to verify dialogue placement, use FFmpeg to extract frames at intervals and check them visually, compare output against the original requirements.</p></section>
+<section><h2>What it buys you</h2><ul><li><b>Progress tracking</b>: how close to done.</li><li><b>Error handling</b>: detect and correct unexpected results.</li><li><b>Quality</b>: verify output before calling it complete.</li><li><b>Adaptation</b>: change approach based on what is observed.</li></ul></section>
+<section><h2>In practice</h2><p>Ask "how will Claude know if this action worked?" for every tool. Read files before modifying, screenshot after UI actions, check API responses, validate generated content.</p></section>
+<aside class="trap"><strong>Exam wording</strong><p>This is the environment-feedback half of the autonomous agent pattern: tools plus environment feedback in a loop, with a stopping condition. A tool that returns nothing, or "ok", breaks the loop even if the action worked.</p></aside>
+<section><h2>Self-check</h2><details><summary>What does every computer-use action return?</summary><p>A screenshot of the resulting state.</p></details><details><summary>Rule before modifying a file?</summary><p>Read it first.</p></details><details><summary>Question to ask for each tool you build?</summary><p>How will Claude know if this action worked?</p></details></section>
+<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send(&quot;Study check (Claude Architect, BWCA L65 environment inspection): ask me 3 questions about environment inspection with letter buttons, one at a time, tell me the answer and why after each.&quot;)">Ask Tachi</button></div>
 <div class="pager"></div>
 </main>
 </div>

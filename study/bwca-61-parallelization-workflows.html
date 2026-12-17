@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BWCA L61: Parallelization workflows | Claude Architect Foundations | Tachikoma Pages</title>
+<title>Parallelization workflows | Claude Architect Foundations | Tachikoma Pages</title>
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="stylesheet" href="../assets/study.css">
 </head>
@@ -18,11 +18,16 @@
 </nav>
 <main>
 <a class="back" href="../index.html">← Tachikoma Pages</a>
-<div class="kicker">BWCA section 9 · video lesson · link only</div><h1>Parallelization workflows</h1><div class="meta">3 min · Building with the Claude API, lesson  L61 · Guide: 1.6</div><div class="meta" data-done style="margin-top:.8rem"></div>
-<section><h2>Watch</h2><p>The lesson text sits behind the Claude Academy login, so this page only has the link. Sign in, watch, then come back for the check.</p><p><a class="watch" href="https://academy.claude.com/courses/building-with-the-claude-api/parallelization-workflows" target="_blank" rel="noopener">Open the lesson on Claude Academy ↗</a></p></section>
-<section><h2>What it covers</h2><p>Running several LLM calls at once: sectioning a task into independent pieces and voting across several runs. From the lesson title and the course outline. Content not yet extracted.</p></section>
-<section><h2>After watching</h2><ul><li>Add the key idea as a dated line under <em>My notes</em> in <b>building-with-the-claude-api</b> (<code>[[parallelization workflows]]</code> level detail is not needed, one line is).</li><li>Rate it in the session log.</li></ul></section>
-<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send(&quot;Study check (Claude Architect, BWCA  L61 Parallelization workflows): ask me 3 questions about parallelization workflows with letter buttons, one at a time, tell me the answer and why after each.&quot;)">Ask Tachi</button></div>
+<div class="kicker">BWCA section 9 · lesson L61</div><h1>Parallelization workflows</h1><div class="meta">5 min · Building with the Claude API, lesson L61 · Guide: 1.6</div><div class="meta" data-done style="margin-top:.8rem"></div>
+<section><h2>Source</h2><p><a href="https://academy.claude.com/courses/building-with-the-claude-api/parallelization-workflows" target="_blank" rel="noopener">Lesson on Claude Academy</a> · <a href="https://www.youtube.com/watch?v=7ue2dtIZy0M" target="_blank" rel="noopener">video on YouTube</a>. Companion page: <a href="workflows-and-agents.html">Workflows vs agents, decomposition patterns</a>.</p></section>
+<section><h2>Core idea</h2><p>Split one complex decision into several independent calls that run at the same time, then aggregate.</p></section>
+<section><h2>The problem with one big prompt</h2><p>Material designer app: upload a photo of a part, get a recommendation among metal, polymer, ceramic, composite, elastomer, wood. One prompt with every criterion asks Claude to juggle all of them at once, and the result is less reliable. Cramming more criteria into one prompt makes it worse, not better.</p></section>
+<section><h2>The parallel pattern</h2><ul><li>Send the same image to Claude several times at once.</li><li>Each request carries the criteria for one material only.</li><li>Each call judges suitability for its material on its own.</li><li>Send every analysis to a final aggregation call that compares them and picks one.</li></ul><p>Shape: split into sub-tasks, run them in parallel, aggregate. The sub-tasks need not be identical. Each can have its own prompt, tools, or criteria.</p></section>
+<section><h2>Benefits</h2><ul><li><b>Focused attention</b>: one aspect per call, more thorough analysis.</li><li><b>Easier optimization</b>: tune the metal prompt without touching the others.</li><li><b>Scalability</b>: a new material is one more parallel request, no rewrite.</li><li><b>Reliability</b>: less cognitive load per call, more consistent results.</li></ul></section>
+<section><h2>When to use it</h2><p>A complex decision that splits into independent evaluations: several criteria, several options, or several domains of expertise. Each sub-task must be able to run on its own and contribute a distinct piece to the final answer.</p></section>
+<aside class="trap"><strong>Exam wording</strong><p>Parallelization here is sectioning: different criteria per call, then an aggregator. The Building effective agents post names two variants, sectioning and voting. If the exam option says the sub-tasks must be identical, it is wrong.</p></aside>
+<section><h2>Self-check</h2><details><summary>Steps of a parallelization workflow?</summary><p>Split into sub-tasks, run them in parallel, aggregate the results.</p></details><details><summary>Must the parallel sub-tasks use the same prompt?</summary><p>No. Each can have its own prompt, tools, or criteria.</p></details><details><summary>Why is one giant prompt with all criteria worse?</summary><p>Claude juggles every consideration at once, which leads to confusion and suboptimal results.</p></details></section>
+<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send(&quot;Study check (Claude Architect, BWCA L61 parallelization workflows): ask me 3 questions about parallelization workflows with letter buttons, one at a time, tell me the answer and why after each.&quot;)">Ask Tachi</button></div>
 <div class="pager"></div>
 </main>
 </div>

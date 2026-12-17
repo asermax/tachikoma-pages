@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BWCA L66: Workflows vs agents | Claude Architect Foundations | Tachikoma Pages</title>
+<title>Workflows vs agents | Claude Architect Foundations | Tachikoma Pages</title>
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="stylesheet" href="../assets/study.css">
 </head>
@@ -18,11 +18,16 @@
 </nav>
 <main>
 <a class="back" href="../index.html">← Tachikoma Pages</a>
-<div class="kicker">BWCA section 9 · video lesson · link only</div><h1>Workflows vs agents</h1><div class="meta">3 min · Building with the Claude API, lesson  L66 · Guide: 1.6</div><div class="meta" data-done style="margin-top:.8rem"></div>
-<section><h2>Watch</h2><p>The lesson text sits behind the Claude Academy login, so this page only has the link. Sign in, watch, then come back for the check.</p><p><a class="watch" href="https://academy.claude.com/courses/building-with-the-claude-api/workflows-vs-agents" target="_blank" rel="noopener">Open the lesson on Claude Academy ↗</a></p></section>
-<section><h2>What it covers</h2><p>Workflows follow predefined code paths; agents direct their own steps. Same distinction as guide 1.6. From the lesson title and the course outline. Content not yet extracted.</p></section>
-<section><h2>After watching</h2><ul><li>Add the key idea as a dated line under <em>My notes</em> in <b>building-with-the-claude-api</b> (<code>[[workflows vs agents]]</code> level detail is not needed, one line is).</li><li>Rate it in the session log.</li></ul></section>
-<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send(&quot;Study check (Claude Architect, BWCA  L66 Workflows vs agents): ask me 3 questions about workflows vs agents with letter buttons, one at a time, tell me the answer and why after each.&quot;)">Ask Tachi</button></div>
+<div class="kicker">BWCA section 9 · lesson L66</div><h1>Workflows vs agents</h1><div class="meta">5 min · Building with the Claude API, lesson L66 · Guide: 1.6</div><div class="meta" data-done style="margin-top:.8rem"></div>
+<section><h2>Source</h2><p><a href="https://academy.claude.com/courses/building-with-the-claude-api/workflows-vs-agents" target="_blank" rel="noopener">Lesson on Claude Academy</a> · <a href="https://www.youtube.com/watch?v=7HrSnofHIns" target="_blank" rel="noopener">video on YouTube</a>. Companion page: <a href="workflows-and-agents.html">Workflows vs agents, decomposition patterns</a>.</p></section>
+<section><h2>Core idea</h2><p>Default to workflows. Reach for agents only when the steps cannot be known in advance.</p></section>
+<section><h2>Definitions</h2><ul><li><b>Workflows</b>: a predefined series of calls to Claude for a known problem. You can picture the steps ahead of time.</li><li><b>Agents</b>: Claude gets basic tools and formulates a plan to use them. You do not know what tasks will come, so the system must adapt.</li></ul></section>
+<section><h2>Workflows: pros and cons</h2><p><b>Pros</b>: focus on one sub-task at a time, higher accuracy. Easy to evaluate and test since every step is known. Predictable. Suited to specific, well-defined problems.</p><p><b>Cons</b>: less flexible, tied to specific task types. Constrained UX, inputs must match the flow. More upfront design.</p></section>
+<section><h2>Agents: pros and cons</h2><p><b>Pros</b>: flexible UX. Combine tools in unexpected ways. Handle novel situations. Ask the user for input when needed.</p><p><b>Cons</b>: lower task completion rate. Hard to instrument, test, and evaluate because the step sequence is unknown. Less predictable.</p></section>
+<section><h2>When to use each</h2><p>The engineer's job is reliable problem solving. Users do not care about a fancy agent, they want something that works. Implement workflows where possible and use agents only when truly required.</p></section>
+<aside class="trap"><strong>Exam wording</strong><p>The course answer is workflows first, agents only when necessary. Same stance as the Building effective agents post: find the simplest solution, only add complexity when needed. An option that picks an agent because it is "more powerful" is wrong.</p></aside>
+<section><h2>Self-check</h2><details><summary>Default choice per the course?</summary><p>Workflows. Agents only when truly required.</p></details><details><summary>Main downside of agents?</summary><p>Lower completion rate and harder testing, since the steps are not known in advance.</p></details><details><summary>One thing agents can do that workflows cannot?</summary><p>Handle novel situations and ask the user for missing input mid-task.</p></details></section>
+<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send(&quot;Study check (Claude Architect, BWCA L66 workflows vs agents): ask me 3 questions about workflows vs agents with letter buttons, one at a time, tell me the answer and why after each.&quot;)">Ask Tachi</button></div>
 <div class="pager"></div>
 </main>
 </div>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>BWCA L63: Routing workflows | Claude Architect Foundations | Tachikoma Pages</title>
+<title>Routing workflows | Claude Architect Foundations | Tachikoma Pages</title>
 <link rel="icon" type="image/png" href="../assets/favicon.png">
 <link rel="stylesheet" href="../assets/study.css">
 </head>
@@ -18,11 +18,26 @@
 </nav>
 <main>
 <a class="back" href="../index.html">← Tachikoma Pages</a>
-<div class="kicker">BWCA section 9 · video lesson · link only</div><h1>Routing workflows</h1><div class="meta">3 min · Building with the Claude API, lesson  L63 · Guide: 1.6</div><div class="meta" data-done style="margin-top:.8rem"></div>
-<section><h2>Watch</h2><p>The lesson text sits behind the Claude Academy login, so this page only has the link. Sign in, watch, then come back for the check.</p><p><a class="watch" href="https://academy.claude.com/courses/building-with-the-claude-api/routing-workflows" target="_blank" rel="noopener">Open the lesson on Claude Academy ↗</a></p></section>
-<section><h2>What it covers</h2><p>Classifying an input first, then handing it to a specialized prompt or handler. From the lesson title and the course outline. Content not yet extracted.</p></section>
-<section><h2>After watching</h2><ul><li>Add the key idea as a dated line under <em>My notes</em> in <b>building-with-the-claude-api</b> (<code>[[routing workflows]]</code> level detail is not needed, one line is).</li><li>Rate it in the session log.</li></ul></section>
-<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send(&quot;Study check (Claude Architect, BWCA  L63 Routing workflows): ask me 3 questions about routing workflows with letter buttons, one at a time, tell me the answer and why after each.&quot;)">Ask Tachi</button></div>
+<div class="kicker">BWCA section 9 · lesson L63</div><h1>Routing workflows</h1><div class="meta">5 min · Building with the Claude API, lesson L63 · Guide: 1.6</div><div class="meta" data-done style="margin-top:.8rem"></div>
+<section><h2>Source</h2><p><a href="https://academy.claude.com/courses/building-with-the-claude-api/routing-workflows" target="_blank" rel="noopener">Lesson on Claude Academy</a> · <a href="https://www.youtube.com/watch?v=usj5WVAzW5A" target="_blank" rel="noopener">video on YouTube</a>. Companion page: <a href="workflows-and-agents.html">Workflows vs agents, decomposition patterns</a>.</p></section>
+<section><h2>Core idea</h2><p>Classify the input first, then hand it to one specialized pipeline built for that category.</p></section>
+<section><h2>The problem with generic prompts</h2><p>A video-script tool gets "programming" or "surfing" as topics. Programming wants educational content with definitions. Surfing wants entertainment with excitement. One generic prompt handles both poorly.</p></section>
+<section><h2>Setting up categories</h2><p>Define the content genres your app handles and give each a prompt template with a <code>TOPIC</code> placeholder. Lesson example: Entertainment, Educational, Comedy, Personal vlog, Reviews, Storytelling.</p></section>
+<section><h2>How routing works</h2><ol><li><b>Categorization</b>: send the topic with the category list, Claude answers with one label.</li><li><b>Specialized processing</b>: pick that category's template and generate.</li></ol><pre>Categorize the topic of a video into one of the listed categories:
+&lt;topic&gt;Python functions&lt;/topic&gt;
+
+&lt;categories&gt;
+- Educational
+- Entertainment
+- Comedy
+- Personal vlog
+- Reviews
+- Storytelling
+&lt;/categories&gt;</pre><p>Input goes to a router, the router forwards to exactly one pipeline. Each pipeline can have its own workflow, prompts, or tools.</p></section>
+<section><h2>When to use it</h2><ul><li>Diverse request types that need different handling.</li><li>Categories you can define clearly and that cover the cases.</li><li>Claude can classify reliably.</li><li>The gain from specialization beats the extra routing call.</li></ul><p>Typical fits: customer service bots, content generation, anything where the right response depends on the request type.</p></section>
+<aside class="trap"><strong>Exam wording</strong><p>Input goes to one pipeline, never to all of them. The router is an LLM call that returns a category label. If an option describes running every specialist and merging the outputs, that is parallelization with an aggregator, not routing.</p></aside>
+<section><h2>Self-check</h2><details><summary>Two steps of a routing workflow?</summary><p>Categorize the input, then process with that category&#x27;s template or pipeline.</p></details><details><summary>How many pipelines does one input reach?</summary><p>One.</p></details><details><summary>Cost of routing?</summary><p>One extra LLM call per request for the classification step.</p></details></section>
+<div class="quiz"><div><div class="t">Check yourself in Telegram</div><div class="s">Opens a prefilled message to Tachikoma. Answers come back as buttons.</div></div><button onclick="Tachikoma.send(&quot;Study check (Claude Architect, BWCA L63 routing workflows): ask me 3 questions about routing workflows with letter buttons, one at a time, tell me the answer and why after each.&quot;)">Ask Tachi</button></div>
 <div class="pager"></div>
 </main>
 </div>
