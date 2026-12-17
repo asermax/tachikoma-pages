@@ -54,3 +54,6 @@ main details p{margin:.5rem 0 0;color:#444}
  main{padding:1.2rem}
  h1{font-size:1.5rem}
 }
+
+.watch{display:inline-block;padding:.7rem 1.3rem;background:var(--accent);color:#fff;border-radius:8px;font-weight:700;margin:.4rem 0}
+.watch:hover{background:#5568d6;text-decoration:none;color:#fff}
