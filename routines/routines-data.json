@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T02:00:22.399423-03:00",
+  "generated_at": "2026-12-18T02:00:45.653381-03:00",
   "week_start": "2026-12-13",
   "week_label": "December 13 - December 19, 2026",
-  "last_updated": "Thursday, December 17, 2026 at 02:00",
+  "last_updated": "Friday, December 18, 2026 at 02:00",
   "stats": {
-    "completed": 6.666666666666667,
-    "planned": 11,
-    "display": "6.7 / 11"
+    "completed": 10.5,
+    "planned": 14,
+    "display": "10.5 / 14"
   },
   "daily": {
     "Sunday": {
@@ -25,14 +25,14 @@
       "total": 3
     },
     "Wednesday": {
-      "status": "missed",
-      "completed": 0,
+      "status": "partial",
+      "completed": 2,
       "total": 3
     },
     "Thursday": {
-      "status": "empty",
-      "completed": 0,
-      "total": 0
+      "status": "partial",
+      "completed": 2,
+      "total": 3
     },
     "Friday": {
       "status": "empty",
@@ -67,12 +67,12 @@
         },
         {
           "day": "Thu",
-          "status": "pending"
+          "status": "done"
         }
       ],
       "metrics_total": "",
       "comparison": "",
-      "done": 0,
+      "done": 1,
       "total": 2
     },
     {
@@ -94,7 +94,7 @@
         },
         {
           "day": "Wed",
-          "status": "pending"
+          "status": "done"
         },
         {
           "day": "Thu",
@@ -105,9 +105,9 @@
           "status": "pending"
         }
       ],
-      "metrics_total": "180min",
+      "metrics_total": "240min",
       "comparison": "",
-      "done": 3,
+      "done": 4,
       "total": 6
     },
     {
@@ -151,12 +151,12 @@
         },
         {
           "day": "Thu",
-          "status": "pending"
+          "status": "done"
         }
       ],
       "metrics_total": "",
       "comparison": "",
-      "done": 1,
+      "done": 2,
       "total": 2
     },
     {
@@ -170,7 +170,7 @@
         },
         {
           "day": "Wed",
-          "status": "pending"
+          "status": "done"
         },
         {
           "day": "Sat",
@@ -179,7 +179,7 @@
       ],
       "metrics_total": "",
       "comparison": "",
-      "done": 1,
+      "done": 2,
       "total": 3
     }
   ],
