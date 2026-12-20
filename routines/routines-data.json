@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-20T12:25:00.516150-03:00",
+  "generated_at": "2026-12-20T13:45:41.758393-03:00",
   "week_start": "2026-12-20",
   "week_label": "December 20 - December 26, 2026",
-  "last_updated": "Sunday, December 20, 2026 at 12:25",
+  "last_updated": "Sunday, December 20, 2026 at 13:45",
   "stats": {
     "completed": 0,
     "planned": 0,
@@ -193,9 +193,9 @@
   ],
   "spirit": {
     "state": "dormant",
-    "emoji": "\ud83e\udeb2",
-    "title": "\ud83e\udeb2 Summer Cicada",
+    "emoji": "\ud83d\udc19",
+    "title": "\ud83d\udc19 Reef Octopus",
     "image": "assets/dormant.webp",
-    "description": "Your summer cicada rests fast asleep under a sheltering maple leaf beneath the crescent moon and glowing summer fireflies."
+    "description": "Your reef octopus curls up asleep in a coral alcove under a single shaft of moonlight, glowing plankton drifting by."
   }
 }
