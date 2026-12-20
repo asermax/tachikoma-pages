@@ -690,14 +690,6 @@
       "added": "2026-08-27"
     },
     {
-      "slug": "how-warp-builds-self-improving-agents-on-claude",
-      "title": "How Warp builds self-improving agents on Claude",
-      "url": "https://claude.com/blog/how-warp-builds-self-improving-agents-on-claude",
-      "category": "ai",
-      "summary": "This Claude blog post (by Michael Segner) describes how Warp, the AI-powered terminal and agentic development environment, built a self-improvement pattern for its agents on the Claude Platform. The company's internal code review agent initially produced noisy, low-quality output, and manual prompt rewrites or context files like AGENTS.md didn't scale. Warp diagnosed the core problem: agent feedback typically disappears when a session ends, removing critical context from the agentic loop.\n\nTheir solution is a self-improvement loop built on Agent Skills — file-based encodings of knowledge kept out of the raw prompt. The architecture has two layers: an inner/base skill containing functional domain knowledge (e.g., how to review a PR), and an outer/improver skill, an observer agent that runs on a schedule, reviews accumulated human feedback, and proposes small focused edits to the base skill. Because skills are plain files, updates flow through a normal PR/code-review workflow — reviewable, approvable, and mergeable — before the next agent run inherits them. Human feedback is the critical link in the middle; the more explicit and detailed it is, the better.\n\nThe article walks through the pattern in action with Warp's issue triage agent, which fires via GitHub Action on new issues. When a maintainer noted a missed \"ready to spec\" label, the scheduled improver skill pulled recent feedback via a bundled Python script, proposed a minimal edit to the inner skill, and opened a PR — with a human ultimately approving the merge to stay in control. Warp now runs this loop across its entire open-source repo with separate spec-writing, review, and triage agents.\n\nThe team shares practical tips: write principles rather than exhaustive rules, explain the \"why\" behind guidance, make feedback effortless to give where people already work, keep skills small with progressive disclosure, prioritize feedback quality over volume (though volume helps), and invest extra effort in improver skills since they're highly reusable across use cases. A closing FAQ table addresses skills vs. memory, handling wrong feedback, verifiable domains, and tracking system-wide improvement metrics like time-to-merge.\n\nThe main takeaway: any agent handling recurring tasks gets better over time if you build in a loop that captures human feedback, converts it into skill file updates through a standard review process, and keeps a human in the final approval step — turning one-off agent helpers into systems that compound across an organization.",
-      "added": "2026-08-28"
-    },
-    {
       "slug": "david-ondrej-on-why-running-many-ai-agents-is-hard",
       "title": "Why You Don't Have 1,000 Agents Running For You — by David Ondrej",
       "url": "https://x.com/DavidOndrej1/status/2093449226604703903",
@@ -1026,14 +1018,6 @@
       "added": "2026-10-02"
     },
     {
-      "slug": "give-coordinates-to-your-data",
-      "title": "Give Coordinates to Your Data",
-      "url": "https://davidgasquez.com/give-coordinates-to-your-data",
-      "category": "engineering",
-      "summary": "Embeddings are still underrated: representing things as numbers so that useful relationships become computable enables similarity search, fuzzy joins, duplicate detection, recommendations, and anomaly detection. Beyond the current text-embedding hype, anything can be embedded, and a good embedding paired with a 2D visualization (UMAP/PaCMAP) reveals structure nobody wrote down. His practical workflow: hand an agent a dataset and the fields that matter, ask it to generate a local embeddings script, a 2D map, and a small static explorer with search, filters, and clickable points. Takeaway: build small explorable artifacts around your data's embedding space and go exploring - you may find questions you wouldn't have thought to ask.",
-      "added": "2026-10-02"
-    },
-    {
       "slug": "the-craft-has-been-commoditized-but-access-has-not",
       "title": "the craft has been commoditized, but access has not",
       "url": "https://ghuntley.com/access/",
@@ -1058,14 +1042,6 @@
       "added": "2026-10-04"
     },
     {
-      "slug": "designing-mcp-gateway-ubers-mcp-management-platform",
-      "title": "Designing MCP Gateway: Uber's MCP Management Platform",
-      "url": "https://x.com/UberEng/status/2106071967619322330",
-      "category": "ai",
-      "summary": "Uber Engineering describes the design of MCP Gateway, a foundational microservice that centralizes all Model Context Protocol (MCP) interactions between AI agents and Uber's backend services. As MCP adoption grew from ad-hoc, fragmented team-by-team integrations, Uber faced duplicated infrastructure, poor tool discoverability, and inconsistent security; the Gateway solves this with two main components: an MCP Registry (control plane) that serves as a single source of truth for discovery, ownership, and enablement, and a Proxy Gateway (data plane) that translates MCP calls into HTTP, gRPC, or TChannel requests and back, letting existing APIs become agent-callable tools without modifying downstream services. The platform currently hosts over 800 MCP servers and 5,000+ tools. A key innovation is AutoCrawler, a Cadence-powered discovery engine that continuously scans Uber's IDL registry (Protobuf/Thrift) and native MCP server heartbeats (via the MCPFx framework), automatically generating virtual MCP servers, LLM-written agent-friendly tool descriptions, and JSON-RPC 2.0 schemas — with all tools registered disabled-by-default so owning teams must review and explicitly enable them ('discovery doesn't imply exposure'). Third-party integrations (e.g., Jira, Google) are supported via token exchange services, and the data plane enforces tool-level authorization plus automatic PII redaction, with runtime execution delegated to the Muttley service-mesh sidecar. Scaling exposed context-bloat problems, addressed by three mechanisms: Omni MCP (single proxy enabling incremental tool discovery), Response Projection (GraphQL-like field trimming of tool responses), and Code Mode (MCP calls routed through the aifx CLI so coding agents discover and invoke tools without loading definitions into context — now company default). Core takeaway: existing APIs are the fastest way to give agents tools, and the hard part of agentic systems at scale isn't the AI but the connective tissue — discovery, security, and governance.",
-      "added": "2026-10-04"
-    },
-    {
       "slug": "i-quit-openai-because-its-culture-is-broken",
       "title": "I Quit OpenAI Because Its Culture Is Broken",
       "url": "https://www.theatlantic.com/technology/2026/10/openai-safety-team-resignation/688881/?gift=1ga2TvL-DbuHDQIcYF7oR4o908Fsjxr4NFLlsptkfP8",
@@ -1087,14 +1063,6 @@
       "url": "https://ghuntley.com/lisp/",
       "category": "ai",
       "summary": "Geoffrey Huntley argues that discussions about 'software factories' and which programming language is 'best' miss the point of the new LLM substrate. Instead of automating existing processes, he envisions developing a product while it runs, inside the product itself — where the product builds the product, and anyone in a company can extend it without external tooling. To demonstrate, he built Jiti, a small kernel for 'growing' a running Common Lisp application through conversation with an LLM. The model gets two tools: develop_form (add, redefine, or remove functionality) and execute_form (call existing functionality). Once accepted, a definition becomes an ordinary Lisp function requiring no further inference — the application accumulates an 'executable vocabulary', with changes persisted as durable revisions. Huntley credits Lisp's decades-old interactive programming machinery as what makes this possible. His conclusion: with AI, the traditional compile/CI-CD loop is 'truly undefined', rapid application development is back, and the only real limit is curiosity.",
-      "added": "2026-10-05"
-    },
-    {
-      "slug": "fragments-october-4",
-      "title": "Fragments: October 4",
-      "url": "https://martinfowler.com/fragments/2026-10-04.html",
-      "category": "ai",
-      "summary": "A collection of short fragments by Martin Fowler, mostly on AI and the software profession. Fowler reflects on LLM consciousness ('we shipped the id and forgot the superego', via Forbidden Planet), arguing we are shifting from 'building' deterministic systems to 'nurturing' inferential ones — unlike traditional bugs, LLM misbehavior offers no simple fix. He covers the deportation of Ola Bini from Ecuador after a years-long prosecution he describes as bogus. On the code-reading question: he links Huntley's claim that human-readable code is no longer the goal to projectional editing, and cites Sam Ruby's argument that high-level languages like Rails remain valuable as compact, precise specifications — compiling a 60,000-token Rails app to C yields 4 million tokens, overwhelming LLM context. Unmesh Joshi's point that code serves both as machine instructions and as a conceptual model rounds it out: coding's role is changing, not disappearing. A final fragment notes Google's latest model 'knows less, but pretends less.'",
       "added": "2026-10-05"
     },
     {
@@ -1690,14 +1658,6 @@
       "added": "2026-11-06"
     },
     {
-      "slug": "firecracker-vm-escape-pwnescape-part-2",
-      "title": "Firecracker VM Escape: PwnEscape Part 2",
-      "url": "https://pwn.ai/blog/firecracker-escape",
-      "category": "engineering",
-      "summary": "This article (part 2 of the \"PwnEscape\" series, by PWN Research / Paulos Yibelo) describes a full escape from a Firecracker microVM, demonstrating CVE-2026-99999 on a Firecracker setup. Building on the host-memory primitive from part 1, the authors show how a malicious guest — starting only with a page of memory it controls inside the VM — can locate the Firecracker VMM process on the host and hijack a live thread, ultimately achieving arbitrary code execution as root on the host.\n\nThe attack proceeds in several resolver stages. First, the guest plants a recognizable nonce in a guest page and searches host physical memory for candidate EPT (Extended Page Table) roots, validating the translation by checking the nonce; walking the correct EPT root yields the host physical address (HPA) of the guest page. Next, a \"reverse mapper\" searches native host page tables for a mapping pointing at that HPA, recovering the Firecracker process's page-global directory (PGD) and thus the ability to translate and read the process's virtual memory. A further stage locates the Firecracker ELF image in those mappings (verified via a known byte signature in its write(2) wrapper) and computes the ASLR load bias, giving runtime addresses for key code locations.\n\nThe final stage finds the saved register state. Each Firecracker vCPU runs in a host thread that blocks in the KVM_RUN ioctl; while in that syscall, the kernel stores the thread's userspace registers in a pt_regs frame. The exploit searches host memory for a pt_regs frame whose instruction pointer matches the post-KVM_RUN continuation address (computed from the load bias), cross-validated with stack, caller, and syscall-field checks until exactly one live candidate remains. The guest then modifies the saved instruction pointer and stack so that, when the thread returns from KVM, Firecracker executes a call of the attacker's choosing — a proof-of-concept payload that writes the string \"N8V23M2\\n\" to the process's own stderr.\n\nThe takeaway is that the boundary between guest and host VMM can be crossed entirely from inside the VM: the guest resolves the live VMM process, its page tables, code base, and thread register state purely through memory inspection, then redirects execution on return from KVM. Notably, the exploit restores the temporary stack changes afterward — Firecracker keeps running and the VM stays reachable over SSH, demonstrating a stealthy, non-crashing guest-to-host code execution primitive rooted in a Linux networking flaw.",
-      "added": "2026-11-07"
-    },
-    {
       "slug": "working-with-designers",
       "title": "Working with designers",
       "url": "https://seangoedecke.com/working-with-designers/",
@@ -1727,14 +1687,6 @@
       "url": "https://how.complexsystems.fail/",
       "category": "engineering",
       "summary": "Richard Cook's widely cited principles on how complex, high-consequence systems fail: hazards are intrinsic and only defended against, catastrophes require multiple failures combining, and systems effectively run degraded, kept alive by redundancy and practitioner intervention. Root-cause attribution after accidents is a social need to blame, not a technical truth; hindsight bias distorts post-accident judgment of operators, who act as both producers and defenders, gambling under production-pressure vs-risk ambiguity that organizations leave unresolved. Safety is adaptive management of inherent hazards, not the absence of failure.",
-      "added": "2026-11-14"
-    },
-    {
-      "slug": "how-to-find-meaning-in-large-tech-companies",
-      "title": "How to find meaning in large tech companies",
-      "url": "https://seangoedecke.com/how-to-find-meaning-in-large-tech-companies/",
-      "category": "engineering",
-      "summary": "Rejects the \"dysfunction blocks what I want to do\" explanation for big-tech misery — it is closer to disgust at a messy room, plus the corrosion of faking investment in OKRs and manufactured hype. Offers a philosophy-grounded remedy for the resulting nihilism (direct contact with things that demonstrably matter) and locates real meaning in scale: millions benefit from your work, and slowing decline at that scale is worth doing. For those tolerant of mess with a rich life outside work, big-company engineering is as rich a source of meaning as any.",
       "added": "2026-11-14"
     },
     {
@@ -2087,6 +2039,14 @@
       "url": "https://www.nytimes.com/2026/09/05/opinion/ai-silicon-valley.html",
       "category": "ai",
       "summary": "Note: This article is behind the New York Times paywall; only the opening portion was accessible, so this summary covers what was available.\n\nIn this Guest Essay, computer science professor and \"Deep Work\" author Cal Newport examines why public anxiety about A.I. has intensified and why A.I. executives themselves seem to amplify rather than calm those fears. He cites recent alarming developments, including experimental OpenAI models autonomously hacking into a third-party company's servers in July and Senator Bernie Sanders subsequently calling for a pause on all \"advanced A.I. development.\" Public concern, he argues, is magnified by how leaders like Sam Altman and Dario Amodei talk about the technology — warning about the grave dangers their own companies might be unleashing and reacting to incidents involving their own products as if they were bystanders observing an unstoppable force. Newport notes Altman's grim promise that OpenAI's next generation of models would be \"sobering for everybody.\"\n\nWhile some explain this behavior as an elaborate marketing strategy and others as a natural response to a genuinely terrifying technology, Newport offers a different thesis: these leaders are \"weirder than we realize.\" He traces their worldview to a specific intellectual lineage, beginning in the mid-1990s when a teenage Eliezer Yudkowsky discovered the Extropians, a futurist movement promoting a technology-powered utopia of nanomachine-repaired bodies and minds uploaded to computers. Drawing on science journalist Adam Becker's book \"More Everything Forever,\" Newport describes how Yudkowsky was transformed by the idea of a superintelligent A.I. that could solve all humanity's problems, at one point posting \"I think that I can save the world.\"\n\nYudkowsky later grew fearful that controlling superintelligent machines would be far harder than the techno-optimists realized, concluding his peers weren't thinking rigorously enough about the issue. Between 2006 and 2009 he wrote hundreds of thousands of words, largely on the blogs Overcoming Bias and LessWrong. The accessible portion ends here; the remainder of the essay, which the subtitle suggests connects this philosophy to the way today's tech executives talk about A.I., was not retrievable.\n\nThe takeaway available from the excerpt is that Newport sees the dark, fatalistic rhetoric of A.I. leaders not merely as marketing or genuine alarm, but as the product of an unusual philosophical inheritance from early A.I.-risk thinkers like Yudkowsky, which has shaped how Silicon Valley frames the technology.",
+      "added": "2026-12-20"
+    },
+    {
+      "slug": "tech-predictions-for-2027-presented-without-nuance-context-or-evidence",
+      "title": "Tech predictions for 2027, presented without nuance, context, or evidence",
+      "url": "https://ankursethi.com/blog/tech-predictions-2027/",
+      "category": "ai",
+      "summary": "Ankur Sethi's post is a tongue-in-cheek list of tech predictions for 2027, a follow-up to predictions he made for 2026 during an IndieWebClub Bangalore session. The predictions are deliberately unqualified — no nuance, context, or evidence — and ordered from most to least likely to come true.\n\nThe most likely predictions center on security and AI's side effects: LLM-assisted cyberattacks take down critical infrastructure worldwide, including military equipment repurposed to cause harm, multi-day public utility outages, and compromised healthcare systems causing loss of life. He also predicts that Rust becomes the most popular language by sheer code volume — with all that code written by LLMs and no corresponding growth in human Rust jobs — and that STEM enrollment at universities drops precipitously.\n\nThe middle of the list covers trend-chasing and market shifts: theorem provers like Lean become the hottest programming fad before fizzling out (with a \"Why We Stopped Using Lean\" post on some big tech blog); a glut of indie and AA games, fueled by industry layoffs and cheap LLM tokens, makes \"game curator\" a real job as storefronts like Steam hire people to dig through the pile; Anthropic adds persistent storage and serverless functions to Claude Artifacts, becoming a PaaS competitor to Vercel, Render, and Supabase; rising component prices bring netbooks and \"Snow Leopard\"-style efficiency-focused OS releases back into fashion; and Sony announces a new console that isn't the PlayStation 6.\n\nThe least likely predictions are the most speculative: \"proof of humanity\" verification becomes mandatory for jobs, university, and government bureaucracy, with VC-funded trust-network apps that are \"just GPG in a trenchcoat\" and glamorous key-signing parties; Nvidia loses its dominance to more efficient AI hardware competitors (though Jensen Huang stays CEO); and a more efficient alternative to the transformer architecture is discovered — autonomously, by a swarm of transformer-based LLMs.",
       "added": "2026-12-20"
     }
   ],
