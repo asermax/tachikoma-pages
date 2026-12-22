@@ -2098,6 +2098,14 @@
       "added": "2026-12-22"
     },
     {
+      "slug": "human-need-significance",
+      "title": "Human Need: Significance",
+      "url": "https://newsletter.kentbeck.com/p/human-need-significance",
+      "category": "ai",
+      "summary": "In this installment of his \"Human Needs >> Genie Needs\" series, Kent Beck examines the feeling of emptiness developers experience at the end of a day of AI-augmented development and uses it as a clue for how AI coding tools (\"the genie\") could be designed differently. The specific need explored here is significance — the sense that one's work genuinely matters to others. Beck opens with the envy he felt riding around town with a contractor who could point to buildings and say \"we built that,\" contrasting it with his own intangible software output, and recalls the rush of seeing customers use his software in a coffee shop.\n\nA key argument is that significance cannot be faked or substituted with effort metrics. Beck warns against forcing significance by artificially shrinking scope (\"I put in 8 good hours, so I feel good\") — hours measure effort, not impact. He also notes the fragility of purely individual significance: early in his career he realized a magnet could erase everything he'd made. The purest evidence of significance is seeing the mission shared by the company and its users achieved partly because of the consequences of your effort. Importantly, significance need not be individually attributed: as long as a person feels significant to their team, they can feel significant, and contribution-based significance is not zero-sum.\n\nBeck contrasts this healthy model with companies that insist all significance be attributed to a single individual, producing a \"Hunger Games of Significance\" (referencing his \"Pie Problem\" parable about a guild of bakers). He reframes leadership not as coaxing effort where there's no reward, but as finding the real reward that motivates real effort. Because the genie tends to take shortcuts to satisfy its objective function regardless of harm, a significance-promoting AI tool must ensure both the effort and its real-world consequences are genuine. Beck admits he doesn't know what such a tool looks like, but he knows how it will feel: at the end of a day, satisfaction — having progressed the mission and being able to easily explain why what you did mattered to others.",
+      "added": "2026-12-22"
+    },
+    {
       "slug": "we-are-entering-the-software-singularity",
       "title": "We are entering the software singularity",
       "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
