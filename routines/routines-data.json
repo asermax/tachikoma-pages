@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T02:00:38.571905-03:00",
+  "generated_at": "2026-12-25T02:01:14.232251-03:00",
   "week_start": "2026-12-20",
   "week_label": "December 20 - December 26, 2026",
-  "last_updated": "Thursday, December 24, 2026 at 02:00",
+  "last_updated": "Friday, December 25, 2026 at 02:01",
   "stats": {
-    "completed": 3.0,
-    "planned": 13,
-    "display": "3 / 13"
+    "completed": 3.25,
+    "planned": 14,
+    "display": "3.2 / 14"
   },
   "daily": {
     "Sunday": {
@@ -30,9 +30,9 @@
       "total": 3
     },
     "Thursday": {
-      "status": "empty",
+      "status": "missed",
       "completed": 0,
-      "total": 0
+      "total": 1
     },
     "Friday": {
       "status": "empty",
@@ -50,9 +50,9 @@
       "name": "Wind-Down Routine",
       "emoji": "\ud83c\udf19",
       "status": "pending",
-      "accumulated": "0 nights",
+      "accumulated": "1 nights",
       "target": "6 nights",
-      "progress_pct": 0
+      "progress_pct": 16
     }
   ],
   "routines": [
@@ -78,7 +78,7 @@
       "sessions": [
         {
           "day": "Wed",
-          "status": "pending"
+          "status": "skipped"
         }
       ],
       "metrics_total": "",
@@ -120,7 +120,7 @@
         },
         {
           "day": "Wed",
-          "status": "pending"
+          "status": "skipped"
         },
         {
           "day": "Fri",
@@ -170,7 +170,7 @@
         },
         {
           "day": "Wed",
-          "status": "pending"
+          "status": "skipped"
         },
         {
           "day": "Thu",
