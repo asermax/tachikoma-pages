@@ -1,0 +1,201 @@
+{
+  "generated_at": "2026-12-27T14:43:22.873636-03:00",
+  "week_start": "2026-12-20",
+  "week_label": "December 20 - December 26, 2026",
+  "last_updated": "Sunday, December 27, 2026 at 14:43",
+  "stats": {
+    "completed": 3.3333333333333335,
+    "planned": 18,
+    "display": "3.3 / 18"
+  },
+  "daily": {
+    "Sunday": {
+      "status": "partial",
+      "completed": 1,
+      "total": 2
+    },
+    "Monday": {
+      "status": "partial",
+      "completed": 2,
+      "total": 3
+    },
+    "Tuesday": {
+      "status": "missed",
+      "completed": 0,
+      "total": 4
+    },
+    "Wednesday": {
+      "status": "missed",
+      "completed": 0,
+      "total": 3
+    },
+    "Thursday": {
+      "status": "missed",
+      "completed": 0,
+      "total": 1
+    },
+    "Friday": {
+      "status": "missed",
+      "completed": 0,
+      "total": 2
+    },
+    "Saturday": {
+      "status": "missed",
+      "completed": 0,
+      "total": 2
+    }
+  },
+  "goals": [
+    {
+      "name": "Wind-Down Routine",
+      "emoji": "\ud83c\udf19",
+      "status": "pending",
+      "accumulated": "2 nights",
+      "target": "6 nights",
+      "progress_pct": 33
+    }
+  ],
+  "routines": [
+    {
+      "id": "basic-workout",
+      "name": "Basic Workout",
+      "emoji": "\ud83d\udcaa",
+      "sessions": [
+        {
+          "day": "Tue",
+          "status": "skipped"
+        }
+      ],
+      "metrics_total": "",
+      "comparison": "",
+      "done": 0,
+      "total": 1
+    },
+    {
+      "id": "music-practice",
+      "name": "Music Practice",
+      "emoji": "\ud83c\udfb7",
+      "sessions": [
+        {
+          "day": "Wed",
+          "status": "skipped"
+        }
+      ],
+      "metrics_total": "",
+      "comparison": "",
+      "done": 0,
+      "total": 1
+    },
+    {
+      "id": "piano-practice",
+      "name": "Piano Practice",
+      "emoji": "\ud83c\udfb9",
+      "sessions": [
+        {
+          "day": "Mon",
+          "status": "done"
+        }
+      ],
+      "metrics_total": "0.8h",
+      "comparison": "",
+      "done": 1,
+      "total": 1
+    },
+    {
+      "id": "reading",
+      "name": "Reading",
+      "emoji": "\ud83d\udcd6",
+      "sessions": [
+        {
+          "day": "Sun",
+          "status": "skipped"
+        },
+        {
+          "day": "Mon",
+          "status": "skipped"
+        },
+        {
+          "day": "Tue",
+          "status": "skipped"
+        },
+        {
+          "day": "Wed",
+          "status": "skipped"
+        },
+        {
+          "day": "Fri",
+          "status": "skipped"
+        },
+        {
+          "day": "Sat",
+          "status": "skipped"
+        }
+      ],
+      "metrics_total": "",
+      "comparison": "",
+      "done": 0,
+      "total": 6
+    },
+    {
+      "id": "rock-climbing",
+      "name": "Rock Climbing",
+      "emoji": "\ud83e\uddd7",
+      "sessions": [
+        {
+          "day": "Tue",
+          "status": "skipped"
+        }
+      ],
+      "metrics_total": "",
+      "comparison": "",
+      "done": 0,
+      "total": 1
+    },
+    {
+      "id": "yoga",
+      "name": "Yoga",
+      "emoji": "\ud83e\uddd8",
+      "sessions": [
+        {
+          "day": "Sun",
+          "status": "done"
+        },
+        {
+          "day": "Mon",
+          "status": "done"
+        },
+        {
+          "day": "Tue",
+          "status": "skipped"
+        },
+        {
+          "day": "Wed",
+          "status": "skipped"
+        },
+        {
+          "day": "Thu",
+          "status": "skipped"
+        },
+        {
+          "day": "Fri",
+          "status": "skipped"
+        },
+        {
+          "day": "Sat",
+          "status": "skipped"
+        }
+      ],
+      "metrics_total": "",
+      "comparison": "",
+      "done": 2,
+      "total": 7
+    }
+  ],
+  "spirit": {
+    "state": "critical",
+    "emoji": "\ud83d\udc19",
+    "title": "\ud83d\udc19 Reef Octopus",
+    "image": "assets/critical.webp",
+    "description": "Your reef octopus shrinks back into the dark reef with arms pulled tight, a churning current tearing kelp past it."
+  }
+}
