@@ -1306,14 +1306,6 @@
       "added": "2026-10-20"
     },
     {
-      "slug": "do-web-components-have-a-future-if-nobody-is-writing-them",
-      "title": "Do web components have a future if nobody is writing them?",
-      "url": "https://nolanlawson.com/2026/10/19/do-web-components-have-a-future-if-nobody-is-writing-them/",
-      "category": "engineering",
-      "summary": "Lawson examines web components in the AI-coding era: they were designed for hand-typed HTML and economically necessary reuse, conditions agentic coding undermines. Google's Modern Web Guidance treats them as an afterthought; shadow DOM's benefits are matched by compile-time CSS scoping; frameworks themselves are increasingly disposable. Weak salvage arguments remain (micro-frontend sandboxing, framework-agnostic widgets like his emoji-picker). Their one unambiguous victory was explaining the platform — slots, parts, Open UI concepts flowed into standards. Even if they wither, they're woven into the web platform's coherence.",
-      "added": "2026-10-20"
-    },
-    {
       "slug": "evaluations-are-the-real-codebase",
       "title": "Evaluations Are the Real Codebase",
       "url": "https://aicoding.leaflet.pub/3mb526js42k26",
