@@ -2146,6 +2146,14 @@
       "added": "2026-12-27"
     },
     {
+      "slug": "engineering-doesnt-suck-because-of-ai-it-sucks-because-of-irev",
+      "title": "Engineering doesn't suck because of AI; it sucks because of iRev",
+      "url": "https://evanxmerz.com/post/engineering-sucks-because-of-irev/",
+      "category": "engineering",
+      "summary": "Evan Merz argues that the current dissatisfaction in software engineering is not primarily caused by AI, but by a deeper shift in what engineers are asked to do. He grounds the argument in his family history — a great-grandfather who kept his Pittsburgh iron works open through the Great Depression without layoffs, a grandfather who spent nearly 50 years as a civil engineer, and a father in IT protecting bank customers' data — portraying engineering as a traditionally civic-minded profession of people who build things to help their communities. Merz, a software developer in big tech, notes that he was born in 1981 into a world optimistic about engineering, when space travel, medical devices, and consumer gadgets made the profession feel noble and future-oriented.\n\nHe pinpoints the turning point around Apple's 2007 iPhone announcement. In his view, that moment changed engineering \"from being about solving problems, to being about monetizing people,\" ushering in the era of apps, analytics, and algorithms designed to find ever more creative ways to extract money from consumers. He contrasts his early career — where as a contractor in 2004 he was handed printed designs and specifications and told to build the described maps app — with his time at Meta, where he was rarely given a spec and instead assigned a specific amount of incremental revenue (\"iRev\") to figure out how to deliver.\n\nMerz argues that while Meta may be unusually direct about being valued by the dollar, most modern companies are no longer focused on solving problems at all, only on new ways of extracting money from consumers. This, he says, changes the engineer's social role: the job is no longer building things that help communities, but measuring people's behavior and profiting from it — a Rube Goldberg device for extracting money through a phone, as his illustration puts it.\n\nHis conclusion is that complaints about AI ruining engineering capture only half the story. Engineers once built things to help people; after 2007 they at least built things to make money; now, with AI, \"we don't even build things.\" AI is merely \"the straw that broke the camel's back\" — the real frustration is that engineers want to help their communities and are tired of social structures that force them to do otherwise.",
+      "added": "2026-12-28"
+    },
+    {
       "slug": "human-need-economics-orxx-through-humanity",
       "title": "Human Need: Economics OrXX Through Humanity",
       "url": "https://newsletter.kentbeck.com/p/human-need-economics-orxx-through",
