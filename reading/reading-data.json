@@ -2234,6 +2234,14 @@
       "added": "2027-01-01"
     },
     {
+      "slug": "ten-reasons-to-be-optimistic-about-software-engineering-and-ai",
+      "title": "Ten reasons to be optimistic about software engineering and AI",
+      "url": "https://seangoedecke.com/reasons-to-be-optimistic/",
+      "category": "ai",
+      "summary": "Sean Goedecke acknowledges the grim outlook for software engineers — in 2018 his job was typing code, by 2026 he wrote only a few hundred lines by hand, and by 2030 companies may not need to pay him at all — but counters the pessimism with ten reasons for hope about the profession's future in the age of AI.\n\nSeveral of his reasons rest on the enduring value of human expertise and judgment. He notes that in other domains where AI became superhuman, like chess, human-AI \"centaur\" partnerships remained stronger than AI alone for decades, suggesting a similar window for engineering careers. LLMs also reward expertise: the best drivers of AI tools are domain experts, as seen in mathematicians using AI and experienced game developers producing the best vibe-coded games. Moreover, the engineer's job is to align code with a company's values rather than just produce good code — and bugs are \"socially constructed,\" requiring contextual knowledge of the organization that humans absorb well and AI handles poorly. He also cautions that current AI still has glaring gaps in taste, that pure vibecoding is unproven as a long-term maintenance strategy, and that Twitter demos understate how much agents must be supervised.\n\nOther reasons are structural or external. If AI can replace some engineers, the world will contain vastly more software, and the Jevons paradox could mean demand for engineers holds steady even as per-line productivity soars. AI-powered cyberattacks may force companies that never invested in engineering to maintain standing recovery teams, potentially doubling the industry. He also lists ways AI progress itself could stall: training hitting a wall on taste-based skills, safety limits (agents capable of replacing engineers may be too dangerous to deploy because coding ability is linked to cyberattack ability), and regulatory or political barriers given strongly anti-AI public sentiment in the US.\n\nHis final and broadest point is epistemic humility: people are consistently wrong when predicting the outcome of periods of great change — as with Industrial Revolution predictions of mass unemployment and famine — so today's confident forecasts about AI's impact on software engineering are probably wrong too, and the outcome will likely be both bad and good in ways that are hard to foresee.",
+      "added": "2027-01-01"
+    },
+    {
       "slug": "what-do-people-do-all-day",
       "title": "What Do People Do All Day?",
       "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
