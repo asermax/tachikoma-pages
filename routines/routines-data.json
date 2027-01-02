@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T02:01:03.568925-03:00",
+  "generated_at": "2027-01-02T02:01:07.280335-03:00",
   "week_start": "2026-12-27",
   "week_label": "December 27 - January 02, 2027",
-  "last_updated": "Friday, January 01, 2027 at 02:01",
+  "last_updated": "Saturday, January 02, 2027 at 02:01",
   "stats": {
-    "completed": 2.5,
-    "planned": 14,
-    "display": "2.5 / 14"
+    "completed": 2.4,
+    "planned": 16,
+    "display": "2.4 / 16"
   },
   "daily": {
     "Sunday": {
@@ -35,9 +35,9 @@
       "total": 1
     },
     "Friday": {
-      "status": "empty",
+      "status": "missed",
       "completed": 0,
-      "total": 0
+      "total": 2
     },
     "Saturday": {
       "status": "empty",
